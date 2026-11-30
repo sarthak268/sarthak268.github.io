@@ -3,20 +3,18 @@
   "name": "Sarthak Bhagat",
   "profile_url": "https://x.com/sarthak__bhagat",
   "followers": 1670,
-  "updated_at": "2026-11-30T22:53:50.268207+00:00",
+  "updated_at": "2026-11-30T22:59:02.019942+00:00",
   "updated_date": "2026-11-30",
   "since_year": 2021,
   "source": "https://api.fxtwitter.com",
-  "timeline_exhausted": false,
+  "timeline_exhausted": true,
   "scope": "Original posts and quote posts by the profile owner. Replies and plain reposts excluded. Previously indexed posts are retained with their last-known engagement.",
   "refresh": {
-    "status": "partial",
+    "status": "ok",
     "new_posts": 0,
     "refreshed_posts": 153,
     "retained_posts": 0,
-    "warnings": [
-      "Timeline stopped at page 19: HTTPError"
-    ]
+    "warnings": []
   },
   "post_count": 153,
   "metrics": {
@@ -70,7 +68,7 @@
     {
       "id": "2125928682112123038",
       "url": "https://x.com/sarthak__bhagat/status/2125928682112123038",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "We might be entering a decade where centuries-old scientific problems fall in a matter of weeks.\n\nNuclear fusion, aging, interstellar travel, Dyson spheres — things we've long considered science fiction might become engineering problems within our lifetimes.\n\nWe'll conquer it all. What a time to be alive.",
@@ -80,8 +78,8 @@
       "likes": 270,
       "reposts": 19,
       "replies": 12,
-      "views": 7505,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "views": 7506,
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2122781374323315033",
@@ -97,7 +95,7 @@
       "reposts": 19,
       "replies": 20,
       "views": 34314,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1821757702806368329",
@@ -113,12 +111,12 @@
       "reposts": 48,
       "replies": 5,
       "views": 46638,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2113300177910124670",
       "url": "https://x.com/sarthak__bhagat/status/2113300177910124670",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "We're finally coming out of stealth at @WarpSciences! 🚀\n\nA little story about how I ended up at Warp:\n\nA few months ago, @shagunuppls and I were building a company around robotics infrastructure for scientific discovery. We had some amazing angels backing us and decided to reach out to @kevinweil, who previously led science initiatives at @OpenAI, hoping to get him on as an angel investor.\n\nTurns out Kevin had been thinking about many of the same things, and somewhere in our conversations he floated a crazy idea: what if we joined forces?\n\nI didn’t take it very seriously at first, but we cared so deeply about this mission that it was hard not to explore the idea. That led to a series of hours-long conversations with Kevin, @dpatil, and Sol. Somewhere along the way, we realized that we really enjoyed working together and had an unusually strong alignment on how we wanted to solve the technical problem and what kind of company we wanted to build.\n\nEventually, joining forces started to feel obvious. The mission stayed the same: accelerate the pace of science. But we now had the opportunity to make it much faster, bigger, and more ambitious.\n\nWe’ve spent the last few months heads down, building an incredible team and laying the foundations for what’s ahead.\n\nAnd now, we're ready to show the world what we've been building.",
@@ -129,7 +127,7 @@
       "reposts": 6,
       "replies": 37,
       "views": 12346,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2074245837593641028",
@@ -145,7 +143,7 @@
       "reposts": 6,
       "replies": 20,
       "views": 18484,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1354012392007471105",
@@ -161,12 +159,12 @@
       "reposts": 3,
       "replies": 3,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1987244069274460499",
       "url": "https://x.com/sarthak__bhagat/status/1987244069274460499",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "What a time to join @1X_tech\n\nWe’re about to bring humanoid robots into homes — a leap that will reshape daily life in ways we’re only beginning to imagine\n\nGrateful to be joining at such a pivotal point in human history, alongside @ericjang11 @BerntBornich \n\nBring on the robots!",
@@ -177,7 +175,7 @@
       "reposts": 6,
       "replies": 20,
       "views": 24616,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1801118423767797790",
@@ -193,7 +191,7 @@
       "reposts": 1,
       "replies": 4,
       "views": 6972,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1807258694108971480",
@@ -209,7 +207,7 @@
       "reposts": 2,
       "replies": 4,
       "views": 6203,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1709594837870326143",
@@ -225,7 +223,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 2511,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1622815447807856642",
@@ -241,12 +239,12 @@
       "reposts": 1,
       "replies": 2,
       "views": 3017,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1655475402427752449",
       "url": "https://x.com/sarthak__bhagat/status/1655475402427752449",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "🥳Thrilled to announce that I have been selected as one of the 200 young researchers to attend the Heidelberg Laureate Forum @HLForum 2023! It's an incredible opportunity to connect with the most prestigious research award recipients across fields of science, math, and computing",
@@ -257,12 +255,12 @@
       "reposts": 1,
       "replies": 1,
       "views": 6491,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2092294074128879715",
       "url": "https://x.com/sarthak__bhagat/status/2092294074128879715",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "A lot of VLA generalization may already be sitting inside the pretrained backbone. The challenge is preserving and eliciting it rather than relearning everything from robot demos. \n\nReally interesting direction beyond pure BC.",
@@ -273,7 +271,7 @@
       "reposts": 4,
       "replies": 0,
       "views": 5171,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1708427796769309099",
@@ -289,7 +287,7 @@
       "reposts": 5,
       "replies": 1,
       "views": 4303,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1683235499882975232",
@@ -305,12 +303,12 @@
       "reposts": 4,
       "replies": 4,
       "views": 8403,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2114133045918011898",
       "url": "https://x.com/sarthak__bhagat/status/2114133045918011898",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "The future of AI-driven science won’t just be about designing better molecules, but building the infrastructure to actually make and test them at scale. \n\nThat’s what we’re building at @warpsciences",
@@ -321,7 +319,7 @@
       "reposts": 1,
       "replies": 0,
       "views": 1857,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1278723915972407296",
@@ -337,7 +335,7 @@
       "reposts": 3,
       "replies": 2,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1251911247689248774",
@@ -353,12 +351,12 @@
       "reposts": 1,
       "replies": 8,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2017696891698614604",
       "url": "https://x.com/sarthak__bhagat/status/2017696891698614604",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "What if robots could plan by dreaming trajectories?\n\nExplored in our paper, accepted at @ieee_ras_icra #ICRA2026.\n\nCode: https://github.com/GenRobo/DreamControl",
@@ -369,7 +367,7 @@
       "reposts": 3,
       "replies": 1,
       "views": 3473,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1846760875438604543",
@@ -385,7 +383,7 @@
       "reposts": 5,
       "replies": 0,
       "views": 2033,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1699260126585344194",
@@ -401,12 +399,12 @@
       "reposts": 2,
       "replies": 0,
       "views": 2623,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1279192061145526272",
       "url": "https://x.com/sarthak__bhagat/status/1279192061145526272",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This work was done as a part of our (me and @shagunuppls) summer internship last year at @sutdsg.\nThe code will be available soon.",
@@ -417,7 +415,7 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1609684120631930881",
@@ -433,12 +431,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 2530,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2010777763654091087",
       "url": "https://x.com/sarthak__bhagat/status/2010777763654091087",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "World models matter because acting in the real world is expensive and unforgiving. If a robot can’t anticipate what will happen next, it has to learn everything the hard way. A world model gives it an internal sense of cause and effect — a way to think before it moves.\n\nFor NEO, that means learning in simulation instead of through endless real-world trial and error. At @1x_tech, we use world models to let NEO practice, test ideas, and understand how its actions change the environment before deploying them on hardware. It’s a faster, safer path to building robots that actually work in the real world.",
@@ -449,7 +447,7 @@
       "reposts": 1,
       "replies": 1,
       "views": 2168,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1526600465299165184",
@@ -465,7 +463,7 @@
       "reposts": 1,
       "replies": 1,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1598469506367733765",
@@ -481,12 +479,12 @@
       "reposts": 4,
       "replies": 3,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2074557147564904700",
       "url": "https://x.com/sarthak__bhagat/status/2074557147564904700",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Crazy how things come full circle — from doing a bachelor’s thesis together to building a company together. \n\nOnwards and upwards 🚀🚀🚀",
@@ -497,12 +495,12 @@
       "reposts": 0,
       "replies": 2,
       "views": 3160,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1927166302512132394",
       "url": "https://x.com/sarthak__bhagat/status/1927166302512132394",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "🤖Had a great time at #ICRA2025 presenting this work!\nThanks to everyone who stopped by the talk and shared thoughtful feedback.\n\n🏆Also honored to receive the Best Workshop Paper Award at the NoC Workshop 🎉\nhttps://nocworkshop.github.io/2025/#schedule",
@@ -513,7 +511,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1466,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1606104428464979969",
@@ -529,12 +527,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 951,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1901725742846922839",
       "url": "https://x.com/sarthak__bhagat/status/1901725742846922839",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "It’s a full house here.\n\n@NVIDIAGTC",
@@ -545,12 +543,12 @@
       "reposts": 4,
       "replies": 0,
       "views": 1758,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2109447113612591116",
       "url": "https://x.com/sarthak__bhagat/status/2109447113612591116",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "From inside the Silicon Valley bubble, it feels like AI has already taken over the world.\n\nZoom out, and you realize most of the world has barely scratched the surface.\n\nThe gap between what AI can do and what people believe it can do might be one of the biggest opportunities of our time.\n\nWe’re still incredibly early.",
@@ -561,7 +559,7 @@
       "reposts": 0,
       "replies": 3,
       "views": 2048,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1985528628541894839",
@@ -577,7 +575,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1120,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1708232464001351886",
@@ -593,12 +591,12 @@
       "reposts": 0,
       "replies": 2,
       "views": 1081,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1603639085045714945",
       "url": "https://x.com/sarthak__bhagat/status/1603639085045714945",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Our paper won the \"Best Demo Paper\" Award at @mmasia22 held in Tokyo, Japan.\nThanks to @RatnRajiv sir for your guidance and kudos to @SahilGo15378332 for his amazing work!",
@@ -609,12 +607,12 @@
       "reposts": 1,
       "replies": 2,
       "views": 1993,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2110829543363883098",
       "url": "https://x.com/sarthak__bhagat/status/2110829543363883098",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "I'm incredibly bullish on vertical robotics companies that go deep on a specific industry and build toward real-world deployment. Construction is one of the biggest opportunities, and Origin is tackling it with an exceptional team and a clear vision.\n\nHuge congratulations to @yogesh_origin, @ashishxdaga, @tusharmakkar08, and the entire @origin_autonomy team on the raise!\n\nExcited to be a small part of this journey and can't wait to see what's next! 🚀",
@@ -625,12 +623,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 1905,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2114865177149743312",
       "url": "https://x.com/sarthak__bhagat/status/2114865177149743312",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Gradually, then suddenly. And then all at once.",
@@ -641,12 +639,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 1218,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2102627287959208191",
       "url": "https://x.com/sarthak__bhagat/status/2102627287959208191",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "We’re entering the golden age of science. \n\nSo much left to discover, and suddenly the tools to discover it.",
@@ -657,7 +655,7 @@
       "reposts": 2,
       "replies": 0,
       "views": 4104,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1600276448261963777",
@@ -673,12 +671,12 @@
       "reposts": 0,
       "replies": 2,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2034825450326040960",
       "url": "https://x.com/sarthak__bhagat/status/2034825450326040960",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Frontier Physical AI Panel, @nvidia #GTC26 🤖\n\nAmazing panel, amazing discussion\nThanks to @CentificGlobal and the AI Circle",
@@ -689,12 +687,12 @@
       "reposts": 1,
       "replies": 1,
       "views": 1678,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1818701067515052422",
       "url": "https://x.com/sarthak__bhagat/status/1818701067515052422",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Scalable data generation just got easier with GRID! \n\nNow, effortlessly generate massive robotics datasets tailored to your needs, all while running your own custom scripts.\n\nSign up now: https://grid.scaledfoundations.ai/",
@@ -705,12 +703,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 933,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1815467963824390534",
       "url": "https://x.com/sarthak__bhagat/status/1815467963824390534",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Excited to announce that @ScaFoAI's GRID Beta waitlist is open! 🎉 \n\nThrilled to be involved in this project. \nGRID is set to transform robotics with AI-powered foundation models, high-fidelity simulation, and continuous ML improvement. \nJoin us in shaping the future of robotics!",
@@ -721,12 +719,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 2220,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1921982248670159049",
       "url": "https://x.com/sarthak__bhagat/status/1921982248670159049",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Scaled Foundations is now General Robotics \n\n@genrobotics_ai 🤖🦾🦿",
@@ -737,12 +735,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 1124,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1898615789223367158",
       "url": "https://x.com/sarthak__bhagat/status/1898615789223367158",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Feynman’s take on Princeton vs. MIT perfectly captures why I chose to work at an early-stage startup. \n\nWhen you're deep in the chaos, hands-on with the tools, that's when real learning happens.",
@@ -753,12 +751,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 915,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1796127285747024211",
       "url": "https://x.com/sarthak__bhagat/status/1796127285747024211",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Dreaming of a robot to clean your room🤔? \n@shagunuppls did too, and now it's real! \n\nCheck out her work on sim2real for long-horizon mobile manipulation. 🤖\nThis project was a year in the making, and I couldn't be prouder! 🎉 \n\nSay goodbye to clutter with @hellorobotinc SPIN!",
@@ -769,12 +767,12 @@
       "reposts": 2,
       "replies": 0,
       "views": 1261,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2125313332232262081",
       "url": "https://x.com/sarthak__bhagat/status/2125313332232262081",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This has to be one of the most fascinating and satisfying applications of AI — helping us discover new worlds beyond our own",
@@ -785,7 +783,7 @@
       "reposts": 2,
       "replies": 0,
       "views": 1218,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1640934927561531392",
@@ -801,12 +799,12 @@
       "reposts": 3,
       "replies": 0,
       "views": 22771,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1968742625369809366",
       "url": "https://x.com/sarthak__bhagat/status/1968742625369809366",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Are you tired of humanoid videos just showing off dancing or kung-fu? 🕺🥋\n\nWe’re working on something different: humanoids doing useful (but deceptively hard) tasks — like, opening drawers at different heights.\n\nSeemingly simple, actually very challenging. 👇",
@@ -817,12 +815,12 @@
       "reposts": 2,
       "replies": 1,
       "views": 5410,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1856406476404994179",
       "url": "https://x.com/sarthak__bhagat/status/1856406476404994179",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "I've had the pleasure of working with @SimonStepputtis  —he's an exceptional researcher in robotics. If you're looking for someone with a unique perspective on robot learning, I highly recommend reaching out!",
@@ -833,7 +831,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 485,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1613767430807097345",
@@ -849,7 +847,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 818,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2044980175654490385",
@@ -865,12 +863,12 @@
       "reposts": 0,
       "replies": 3,
       "views": 574,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1973427783356522888",
       "url": "https://x.com/sarthak__bhagat/status/1973427783356522888",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Embodied intelligence is the ability to perceive, reason, act, and adapt within the real world.",
@@ -881,12 +879,12 @@
       "reposts": 2,
       "replies": 0,
       "views": 1407,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1876512739205795873",
       "url": "https://x.com/sarthak__bhagat/status/1876512739205795873",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Excited to partner with @nvidia on this mission to democratize robotics!\n\n#CES2025 @NVIDIARobotics",
@@ -897,12 +895,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 1213,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1844446425356337245",
       "url": "https://x.com/sarthak__bhagat/status/1844446425356337245",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Check out MatMamba: a scalable state space model combining Matryoshka-style learning with Mamba2 for efficient, adaptive inference across model sizes!\nMatMamba delivers high performance on language & vision tasks while optimizing compute.\n\nLed by @Abhinav95_ at @ScaFoAI",
@@ -913,7 +911,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 584,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1745932753546174617",
@@ -929,7 +927,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1096,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1612355292158631936",
@@ -945,12 +943,12 @@
       "reposts": 0,
       "replies": 2,
       "views": 802,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2114508715659579554",
       "url": "https://x.com/sarthak__bhagat/status/2114508715659579554",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Surprisingly accurate! \n\nTurns out I've read exactly 50% of these books 👀",
@@ -961,12 +959,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 847,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2094990321323294929",
       "url": "https://x.com/sarthak__bhagat/status/2094990321323294929",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Great summary of @deepakpathak's perspective on generalist robot learning; especially the interplay between cross-embodiment learning, data scaling, and real-world deployment.",
@@ -977,12 +975,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 1175,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2079450967100248308",
       "url": "https://x.com/sarthak__bhagat/status/2079450967100248308",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "AI isn’t just accelerating software, it’s accelerating the pace of discovery itself. \n\nMathematics is only the beginning.",
@@ -993,12 +991,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 1202,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2044473945571922023",
       "url": "https://x.com/sarthak__bhagat/status/2044473945571922023",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This is the core loop for scalable robotics: skills → simulation → refinement → deployment.\nTight feedback, faster iteration, and systems that actually improve in the real world.\n\nRead more about @genrobotics_ai’ approach here: https://www.generalrobotics.company/post/intelligence-grid",
@@ -1009,12 +1007,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 576,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1954967372646986050",
       "url": "https://x.com/sarthak__bhagat/status/1954967372646986050",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Real2Sim2Real in GRID",
@@ -1025,12 +1023,12 @@
       "reposts": 1,
       "replies": 1,
       "views": 717,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1900712590281687219",
       "url": "https://x.com/sarthak__bhagat/status/1900712590281687219",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Join us for some hands on robotics development with GRID.\n\nSee you at @NVIDIAGTC San Jose!",
@@ -1041,7 +1039,7 @@
       "reposts": 1,
       "replies": 0,
       "views": 837,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1649672877992710144",
@@ -1057,12 +1055,12 @@
       "reposts": 1,
       "replies": 1,
       "views": 2022,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1299272157235572736",
       "url": "https://x.com/sarthak__bhagat/status/1299272157235572736",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Check out our video presentation at https://youtu.be/lIYCMHesVBw, and code available at https://github.com/sarthak268/DisCont.",
@@ -1073,12 +1071,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2107602772099297401",
       "url": "https://x.com/sarthak__bhagat/status/2107602772099297401",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "We got AI discovering new math before GTA 6 🥲\n\nFeels like we’re watching the boundaries of what’s possible move in real time.",
@@ -1089,12 +1087,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 477,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2077888999713317153",
       "url": "https://x.com/sarthak__bhagat/status/2077888999713317153",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Start before you feel ready. \n\nThe rest catches up.",
@@ -1105,12 +1103,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 1093,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2070689901113454683",
       "url": "https://x.com/sarthak__bhagat/status/2070689901113454683",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Leaderboards measure capability; production creates the private quality layer that compounds over time.\n\nKudos to team @neosigmaai",
@@ -1121,12 +1119,12 @@
       "reposts": 1,
       "replies": 2,
       "views": 2014,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2054445759265992909",
       "url": "https://x.com/sarthak__bhagat/status/2054445759265992909",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Got a chance to see an early preview of this before launch and @mexitlan and the @HapticLabsAI team has done an amazing job!\n\nGreat to see more people contributing to open source robotics like this. The ecosystem needs a lot more efforts in this direction. \n\nExcited to see where this goes.",
@@ -1137,12 +1135,12 @@
       "reposts": 3,
       "replies": 0,
       "views": 963,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2043758568537727351",
       "url": "https://x.com/sarthak__bhagat/status/2043758568537727351",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Used @ousterlidar ZED in the past and had a really positive experience, solid performance and easy to work with.\n\nThis is great news for the robotics community. More capable, accessible sensing stacks only push the whole field forward.",
@@ -1153,7 +1151,7 @@
       "reposts": 1,
       "replies": 0,
       "views": 669,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2034010740831752305",
@@ -1169,12 +1167,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 2007,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1976407076663591372",
       "url": "https://x.com/sarthak__bhagat/status/1976407076663591372",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Great breakdown of why most robotics stacks fail to scale — and what it takes to fix that. 👇",
@@ -1185,12 +1183,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 532,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1770172060502770146",
       "url": "https://x.com/sarthak__bhagat/status/1770172060502770146",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "It’s better to take your time and find the project that, “if successful, will make the rest of my career look like a footnote.”\n-@sama",
@@ -1201,12 +1199,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 1279,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2118053150645252170",
       "url": "https://x.com/sarthak__bhagat/status/2118053150645252170",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Every time a human corrects an agent, there’s a lesson worth keeping. Turning those moments into evals is how you make progress measurable.\n\nExcited to see NeoEval bring this feedback loop to production agents. Congrats @gauri__gupta, @ritvikkapila and team!",
@@ -1217,12 +1215,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 636,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2096707842921386412",
       "url": "https://x.com/sarthak__bhagat/status/2096707842921386412",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "India’s space ambitions are entering an exciting new phase.\n\nMore rockets, more satellites, higher launch cadence, and increasingly ambitious missions. Space is becoming one of the most exciting frontiers of this decade — and it’s great to see 🇮🇳 pushing deeper into it. 🚀",
@@ -1233,12 +1231,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 397,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2040207896961786100",
       "url": "https://x.com/sarthak__bhagat/status/2040207896961786100",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "That’s home. Every story, every dream, every life.\n\n“Earth is the cradle of humanity, but one cannot live in the cradle forever.” — Konstantin Tsiolkovsky\n\nA fragile world in the vast dark… and still, we choose to go further. 🌍✨\n\nTo Earth and beyond 🥂",
@@ -1249,12 +1247,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 352,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1990658895224975773",
       "url": "https://x.com/sarthak__bhagat/status/1990658895224975773",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This has to be one of the most impressive robot videos I have seen recently! \n\nTeam @physical_int killin it 🦾",
@@ -1265,12 +1263,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 707,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1937223491499229528",
       "url": "https://x.com/sarthak__bhagat/status/1937223491499229528",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Develop skills faster for @trossenrobotics using @genrobotics_ai's GRID",
@@ -1281,12 +1279,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 300,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1621718954099240960",
       "url": "https://x.com/sarthak__bhagat/status/1621718954099240960",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "\"This is one of my 20. \" --Dhruv Batra\n\nWhen someone like @DhruvBatraDB says that, you know you've got to read that paper.",
@@ -1297,7 +1295,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 1583,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1599513373900935168",
@@ -1313,12 +1311,12 @@
       "reposts": 1,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2067149428381917679",
       "url": "https://x.com/sarthak__bhagat/status/2067149428381917679",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Nice overview of WAMs, where they come from, and how they compare to VLAs",
@@ -1329,7 +1327,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 1149,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2046474049971474893",
@@ -1345,12 +1343,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 483,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1993589456931082496",
       "url": "https://x.com/sarthak__bhagat/status/1993589456931082496",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "At @HLForum 2024, I asked Alexei (Alyosha) Efros which of his works he feels have made a direct impact on everyday life.\n\nHe said science builds layer by layer, so he doesn’t think any single paper of his had that kind of immediate effect — and that very few researchers have.\n\nOne of the few he named was @ilyasut.\nThat’s why people should listen to this podcast.\n\nIlya breaks down the gap between strong eval performance and weaker real-world behavior, the pitfalls of current RL choices, and his view that humans don’t have general knowledge about every task — we have the ability to continually learn. \nA hint, perhaps, at what he’s focusing on now at @ssi.",
@@ -1361,12 +1359,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 713,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1990339411297665194",
       "url": "https://x.com/sarthak__bhagat/status/1990339411297665194",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "A powerful new way to support great scientists and accelerate real-world breakthroughs\n\nKudos @sama and @louisnandre !",
@@ -1377,12 +1375,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 529,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1978716874465575414",
       "url": "https://x.com/sarthak__bhagat/status/1978716874465575414",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "To learn physics is to learn to read the handwriting of the cosmos ☄️🪐",
@@ -1393,12 +1391,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 406,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1608913980847976448",
       "url": "https://x.com/sarthak__bhagat/status/1608913980847976448",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "📢\"A Suspect Identification Framework Using Contrastive Relevance Feedback\" accepted in #WACV2023 @wacv_official 🥳 now available online: https://openaccess.thecvf.com/content/WACV2023/html/Gupta_A_Suspect_Identification_Framework_Using_Contrastive_Relevance_Feedback_WACV_2023_paper.html  \n\n@devanshgupta @shagunuppls @drybuffin @rishi_raj_jain_ @midasIIITD @precog_iiitd \n@RatnRajiv @ponguru @iiitdcai",
@@ -1409,7 +1407,7 @@
       "reposts": 4,
       "replies": 0,
       "views": 1502,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1606936647173562368",
@@ -1425,12 +1423,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 431,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2056886462755504337",
       "url": "https://x.com/sarthak__bhagat/status/2056886462755504337",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "The way @ericjang11 explains complex topics so clearly in this podcast is really impressive.\n\nAs short as my time working with @ericjang11 was, I realized he has a very rare ability to see what’s actually going to work long before it becomes obvious to everyone else.",
@@ -1441,12 +1439,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 643,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2048597131125195239",
       "url": "https://x.com/sarthak__bhagat/status/2048597131125195239",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Reality is the truest verifier.\n\nMore power to AI for science…💪",
@@ -1457,12 +1455,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 821,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2041586035440914818",
       "url": "https://x.com/sarthak__bhagat/status/2041586035440914818",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "New favorite set of space photos.\n\nEvery angle tells the same story. We’re small, but we go far 🚀",
@@ -1473,12 +1471,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 304,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1999695014105104878",
       "url": "https://x.com/sarthak__bhagat/status/1999695014105104878",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "One of the largest humanoid deployments announced so far — now moving into real-world use\n\nProud to be building at @1x_tech",
@@ -1489,12 +1487,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 319,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1977480383177646117",
       "url": "https://x.com/sarthak__bhagat/status/1977480383177646117",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "People really underappreciate Starship.\nIf successful, @SpaceX will have brought launch costs down by ~99% in just a few decades — from the Shuttle to Starship. \n\nThat’s a once-in-a-century leap.",
@@ -1505,12 +1503,12 @@
       "reposts": 1,
       "replies": 2,
       "views": 710,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1814448228760510731",
       "url": "https://x.com/sarthak__bhagat/status/1814448228760510731",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "How do we ensure robots generate safe trajectories? \n\nHave a look at this work by @Parvkpr  that uses a deep learning architecture with logical behavior descriptions to control robots safely. 🚀🤖",
@@ -1521,12 +1519,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 535,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1799900803005599987",
       "url": "https://x.com/sarthak__bhagat/status/1799900803005599987",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Today's match reminded us why sports is such a great teacher. \nIt’s not over until it’s over, and every moment counts.\n\nCongrats to both teams for an unforgettable game! 🇮🇳🏏",
@@ -1537,12 +1535,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 726,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1767653644743430305",
       "url": "https://x.com/sarthak__bhagat/status/1767653644743430305",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Embodied AI is set to take center stage in the next 5-10 years, transforming how we interact with technology and the world around us. \nGet ready for an era of innovation like never before! 🤖",
@@ -1553,7 +1551,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 760,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1611528674079305728",
@@ -1569,7 +1567,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 784,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1601050804211023872",
@@ -1585,7 +1583,7 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1599116980157808641",
@@ -1601,12 +1599,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2124337210241741059",
       "url": "https://x.com/sarthak__bhagat/status/2124337210241741059",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Wouldn’t be surprised if all the remaining Millennium Prize Problems get solved by the end of 2027 👀",
@@ -1617,12 +1615,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 493,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2101519824904171717",
       "url": "https://x.com/sarthak__bhagat/status/2101519824904171717",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Feels like we’re entering a golden age of science.\n\nBetter tools. Faster iteration. Bigger questions. And an absurd number of interesting problems left to solve.\n\nWe can’t afford to slow down now.",
@@ -1633,12 +1631,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 402,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2097401836684894606",
       "url": "https://x.com/sarthak__bhagat/status/2097401836684894606",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "AI is now making progress on one of the seven Millennium Prize Problems, among the hardest unsolved problems in mathematics.\n\nAt this pace, I wouldn’t be surprised if we see most of them solved by next year. The next few years for math and science are going to be incredible.\n\nWhat a time to be alive!",
@@ -1649,12 +1647,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 538,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2039580702933733484",
       "url": "https://x.com/sarthak__bhagat/status/2039580702933733484",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This will inspire a generation of explorers to take humanity further into space 🌌🚀",
@@ -1665,12 +1663,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 311,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2027157506863284461",
       "url": "https://x.com/sarthak__bhagat/status/2027157506863284461",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Block laying off 4,000 people is tough to see. Layoffs are always painful, no matter how you frame them.\n\nBut it also feels like one of the first clear signals of AI-driven productivity actually showing up at scale inside big tech.\n\nIf you’ve been building with tools like @claudeai, @cursor_ai, etc., you’ve probably felt this shift already. The amount a small, focused team can ship today is kind of insane compared to even a year ago. Prototypes in days. Production features in weeks. Entire workflows automated.\n\nThat leverage compounds.\n\nCredit to @jack for making sure severance was generous. That matters a lot in moments like this.\n\nI don’t think this is a “doom” moment. It’s a transition moment. Some current software roles will shrink, yes. But new roles, new companies, and new layers of abstraction are being created just as fast.\n\nWe’re early in a big wave. 🌊\n\nThe real takeaway for anyone in tech: become indispensable. Learn the tools deeply. Don’t just use AI, rather build with it. Orchestrate it. Understand its limits.\n\nThe people who adapt fastest are going to have unfair leverage.\n\nExciting times ahead if you lean in 🚀🚀🚀",
@@ -1681,12 +1679,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 580,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2025116319440638454",
       "url": "https://x.com/sarthak__bhagat/status/2025116319440638454",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Gave it a try today and I’m genuinely blown away. You can feel the polish, the interface design is clean, thoughtful, and beautifully executed.\nAbsolutely loved the vibe. It feels intentional, refined, and world-class. \n\nAlong with their other recent launches, including the OCR model, AI glasses, and more, this really showcases the kind of AI products coming out of India right now.\n\nThe quality bar, the speed of execution, and the clarity of vision really stand out. Sarvam is seriously killing it.\nShipping this consistently with such a small team makes it even more impressive.\nIt’s not just about building models; it’s about building products people love using.\n\nIndia needs a lot more companies like this. Bold, focused, and uncompromising on quality. So much to learn from what Sarvam is doing. Huge congratulations to @pratykumar and the entire @SarvamAI team 👏 🇮🇳",
@@ -1697,12 +1695,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 489,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2022431943187665314",
       "url": "https://x.com/sarthak__bhagat/status/2022431943187665314",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This result isn’t just another benchmark — it shows a frontier AI model like GPT-5.2 contributing to real scientific discovery, not merely performing engineered tasks. \n\nBy helping derive a new theoretical physics result alongside academic researchers, it marks a shift toward AI as a genuine partner in advancing foundational human knowledge — reshaping how research is done and expanding what’s possible in science.",
@@ -1713,12 +1711,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 517,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2000411558787321959",
       "url": "https://x.com/sarthak__bhagat/status/2000411558787321959",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "A defining moment for the Indian space ecosystem 🚀\n\nThe rise of private launch providers is reshaping India’s space journey — faster cycles, bold engineering, and a much broader global footprint ahead.\n\nA strong step forward for India’s space and tech ecosystem.",
@@ -1729,12 +1727,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 510,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1996353465938039242",
       "url": "https://x.com/sarthak__bhagat/status/1996353465938039242",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Signs of life 😍\n\nThis could be huge for humanity! \n\n☄️",
@@ -1745,12 +1743,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 480,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1989099489622388885",
       "url": "https://x.com/sarthak__bhagat/status/1989099489622388885",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Beautiful 🚀",
@@ -1761,12 +1759,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 489,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1973127887105785926",
       "url": "https://x.com/sarthak__bhagat/status/1973127887105785926",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "An ambiguous mission. An amazing team. Excited for what’s next.\n\nMore people should be doing fundamental research at the intersection of science and AI — it’s where the next wave of scientific discoveries will come from.",
@@ -1777,12 +1775,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 236,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1914859772391936329",
       "url": "https://x.com/sarthak__bhagat/status/1914859772391936329",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "One of the most impressive robot videos I have seen lately.",
@@ -1793,12 +1791,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 211,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1840779460964216874",
       "url": "https://x.com/sarthak__bhagat/status/1840779460964216874",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Discover key insights into the future of robotics from someone who's been at the forefront of the field for two decades, driving innovation in generative simulation for robotics and leading autonomous systems and robotics at @MSFTResearch for much of that time.",
@@ -1809,7 +1807,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 392,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1745530624650436932",
@@ -1825,12 +1823,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 305,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1701755237986627856",
       "url": "https://x.com/sarthak__bhagat/status/1701755237986627856",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Science thrives on explanation! It's the driving force of knowledge. \nWhile today's systems can to some extent offer some explanations, they often rely on interpolation of seen data and not extrapolation, which the human mind is capable of.",
@@ -1841,12 +1839,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 417,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1662895696582934528",
       "url": "https://x.com/sarthak__bhagat/status/1662895696582934528",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This is so disheartening...😟",
@@ -1857,12 +1855,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 708,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1616497561367613444",
       "url": "https://x.com/sarthak__bhagat/status/1616497561367613444",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Almost everyone I speak to: they're smarter than I am, they're more hardworking than I am, they're better prepared than I am. They just need to get going.\n--Marc Randolph @marcrandolph",
@@ -1873,12 +1871,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 337,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1606891840464367618",
       "url": "https://x.com/sarthak__bhagat/status/1606891840464367618",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Fascinating and horrifying at the same time...\n🐒->👨‍💼->🤖",
@@ -1889,12 +1887,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 545,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2046420863654994249",
       "url": "https://x.com/sarthak__bhagat/status/2046420863654994249",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Lots of second-order effects packed in here.\n\n@eladgil frames AI as a macro shift: talent liquidity event, compute as currency, and a move from software to “units of work.”",
@@ -1905,12 +1903,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 478,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1985821940112863488",
       "url": "https://x.com/sarthak__bhagat/status/1985821940112863488",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Space tech isn’t just about leaving Earth. \n\nIt’s one of the most powerful levers we have to protect it.",
@@ -1921,12 +1919,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 805,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1975436119249764684",
       "url": "https://x.com/sarthak__bhagat/status/1975436119249764684",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "e/acc 🚀🚀🚀",
@@ -1937,12 +1935,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 312,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1962976898629435454",
       "url": "https://x.com/sarthak__bhagat/status/1962976898629435454",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Procedural scene generation in GRID",
@@ -1953,12 +1951,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 307,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1894920780913492279",
       "url": "https://x.com/sarthak__bhagat/status/1894920780913492279",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Great thread on the secret sauce behind DJI's success.",
@@ -1969,12 +1967,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 356,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1881155844911575179",
       "url": "https://x.com/sarthak__bhagat/status/1881155844911575179",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "🧑‍💻 The code for our paper has been open-sourced: https://github.com/samwli/ShapeGrasp/",
@@ -1985,12 +1983,12 @@
       "reposts": 0,
       "replies": 1,
       "views": 363,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1876373176072151129",
       "url": "https://x.com/sarthak__bhagat/status/1876373176072151129",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Announcing something big tomorrow🤩",
@@ -2001,12 +1999,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 306,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1742982299623588224",
       "url": "https://x.com/sarthak__bhagat/status/1742982299623588224",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "This is super impressive! 🤖",
@@ -2017,12 +2015,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 333,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1663299891840585728",
       "url": "https://x.com/sarthak__bhagat/status/1663299891840585728",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "\"The easy thing for me to is to say Thank you very much, but the tough thing for me would be to work hard another 9 months and come back next year.\"\"\n\nThat's the attitude of a champion, exemplified by India's greatest child, @msdhoni.",
@@ -2033,12 +2031,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 426,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1605679729507536896",
       "url": "https://x.com/sarthak__bhagat/status/1605679729507536896",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "1. Life Changing: The Almanack of @naval Ravikant \n2. Inspiring: Shoe Dog by Phil Knight @NikeUnleash \n3. Thought-provoking: Rework by Jason Fried, David Hansson",
@@ -2049,12 +2047,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 368,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1604543377705664513",
       "url": "https://x.com/sarthak__bhagat/status/1604543377705664513",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Without a doubt!\nWell done @afa! 🥳 \nA poetic ending to @imessi's 🐐 dramatic international career. \nThe best sport ⚽ in the world for a reason!!!",
@@ -2065,12 +2063,12 @@
       "reposts": 1,
       "replies": 0,
       "views": 442,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1602859706892050432",
       "url": "https://x.com/sarthak__bhagat/status/1602859706892050432",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Great news 🥳! \nA team at @Livermore_Lab has successfully achieved fusion ignition, bringing us one step closer to limitless clean energy. \nCongratulations to all involved in this historic discovery!",
@@ -2081,12 +2079,12 @@
       "reposts": 1,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1602579367883948032",
       "url": "https://x.com/sarthak__bhagat/status/1602579367883948032",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "🤖+🧠>>🤖/🧠",
@@ -2097,12 +2095,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2095589657497268638",
       "url": "https://x.com/sarthak__bhagat/status/2095589657497268638",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "The most exciting application of AI might not be what it can create, but what it can help us discover. \n\nThe next few years could show us what happens when increasingly capable models are pointed at the hardest problems in science.",
@@ -2113,12 +2111,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 289,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2032965897103552805",
       "url": "https://x.com/sarthak__bhagat/status/2032965897103552805",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "the true democratization of healthcare using AI 🏥",
@@ -2129,12 +2127,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 338,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2017128213923975651",
       "url": "https://x.com/sarthak__bhagat/status/2017128213923975651",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Really admire the way @demishassabis and the team at @GoogleDeepMind do the work — deep science, long-term thinking, and real impact. \n\nInspiring to watch.",
@@ -2145,12 +2143,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 416,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1998639882546315647",
       "url": "https://x.com/sarthak__bhagat/status/1998639882546315647",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "The next big thing to bet on.",
@@ -2161,12 +2159,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 263,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1604564902324195328",
       "url": "https://x.com/sarthak__bhagat/status/1604564902324195328",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Paul the Octopus 🐙, you have competition !\n\n#FIFAWorldCup #WorldCupFinal  #Messi𓃵",
@@ -2177,12 +2175,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 322,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1593344511807102977",
       "url": "https://x.com/sarthak__bhagat/status/1593344511807102977",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "#Galactica is an ambitious project capable of influencing humans with possibly dangerous repercussions.\n\nThis thread is a must-read.",
@@ -2193,12 +2191,12 @@
       "reposts": 1,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "2024208707702444498",
       "url": "https://x.com/sarthak__bhagat/status/2024208707702444498",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Love the interactive demo: https://php-parkour.github.io/demo.html\n\nDo check it out, it works in the browser!",
@@ -2209,12 +2207,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 331,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1972903525991805232",
       "url": "https://x.com/sarthak__bhagat/status/1972903525991805232",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "😍",
@@ -2225,12 +2223,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 287,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1744515762667368726",
       "url": "https://x.com/sarthak__bhagat/status/1744515762667368726",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "The unique trait that sets us apart from other animals is our ability to discover \"good explanations\".  \nWe must embark on the journey of knowledge creation, as it is the sole pathway to infinite progress.",
@@ -2241,12 +2239,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 345,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1708566000382148631",
       "url": "https://x.com/sarthak__bhagat/status/1708566000382148631",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Interesting results on name-only transfer without the requirement of image samples from the downstream task.",
@@ -2257,12 +2255,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 369,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1694400152411213992",
       "url": "https://x.com/sarthak__bhagat/status/1694400152411213992",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "🇮🇳...🚀...🌕",
@@ -2273,7 +2271,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 238,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1657535122881773569",
@@ -2289,12 +2287,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 223,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1653477750869753858",
       "url": "https://x.com/sarthak__bhagat/status/1653477750869753858",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Throughout history, the arrival of new technologies has resulted in the displacement of jobs. \n\nThis occurred during the introduction of the printing press and the industrial revolution, among others. \n\nWhen equipped with the right skills, they transition to more creative jobs.",
@@ -2305,12 +2303,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 267,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1651468141661134848",
       "url": "https://x.com/sarthak__bhagat/status/1651468141661134848",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Seek love. \nEmbrace love. \nExplore love.",
@@ -2321,12 +2319,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 795,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1617394003359715329",
       "url": "https://x.com/sarthak__bhagat/status/1617394003359715329",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Not All Heroes Wear Capes🫡\n\nCommunity members like @ptrblck_de  play an important role in helping others and making forums a valuable resource for users.\n\nIf you code in PyTorch, then he's your savior.",
@@ -2337,12 +2335,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 399,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1603124510223437824",
       "url": "https://x.com/sarthak__bhagat/status/1603124510223437824",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Amazing thread on NeRFs vs photogrammetry.\nVision folks, do give it a read!",
@@ -2353,12 +2351,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1600943319005433856",
       "url": "https://x.com/sarthak__bhagat/status/1600943319005433856",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Thought-provoking thread.",
@@ -2369,12 +2367,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1598117832348532736",
       "url": "https://x.com/sarthak__bhagat/status/1598117832348532736",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "I checked #ChatGPT out and the answers are astonishingly elaborate and accurate. The fact that it refrains from making any assumptions and counter-questions when the question is unclear is laudable.\n\n@OpenAI is gradually pushing the limits of what machines can comprehend.",
@@ -2385,12 +2383,12 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1838797882931188103",
       "url": "https://x.com/sarthak__bhagat/status/1838797882931188103",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "e/acc",
@@ -2401,12 +2399,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 229,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1803495760996241644",
       "url": "https://x.com/sarthak__bhagat/status/1803495760996241644",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "AI is revolutionizing our world every day – what a time to witness the future unfold!",
@@ -2417,12 +2415,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 406,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1732543278783045728",
       "url": "https://x.com/sarthak__bhagat/status/1732543278783045728",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Quacking with excitement over Google's Gemini model! 🦆✨ \nHats off to Google!🚀✨",
@@ -2433,7 +2431,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 268,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1725938378997170539",
@@ -2449,12 +2447,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 207,
-      "refreshed_at": "2026-11-30T22:53:50.268207+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1701026848321187917",
       "url": "https://x.com/sarthak__bhagat/status/1701026848321187917",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Remains one of my all time favorites.",
@@ -2465,12 +2463,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 325,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1651776449903308803",
       "url": "https://x.com/sarthak__bhagat/status/1651776449903308803",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "Couldn't agree more...",
@@ -2481,12 +2479,12 @@
       "reposts": 0,
       "replies": 0,
       "views": 226,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1614863383374725121",
       "url": "https://x.com/sarthak__bhagat/status/1614863383374725121",
-      "kind": "post",
+      "kind": "quote",
       "author_handle": "sarthak__bhagat",
       "author_name": "Sarthak Bhagat",
       "text": "It's not as glamorous as it seems...🤔",
@@ -2497,7 +2495,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 233,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     },
     {
       "id": "1252156235517841408",
@@ -2513,7 +2511,7 @@
       "reposts": 0,
       "replies": 0,
       "views": null,
-      "refreshed_at": "2026-11-30T22:52:12.871447+00:00"
+      "refreshed_at": "2026-11-30T22:59:02.019942+00:00"
     }
   ],
   "outgoing_interactions": [
