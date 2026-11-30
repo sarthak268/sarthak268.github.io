@@ -112,14 +112,14 @@ permalink: /x-scholar/
             </form>
             <div class="post-results-bar"><p id="post-result-count" role="status" aria-live="polite">{{ scholar.post_count }} posts</p><button id="clear-filters" type="button" hidden>Clear filters</button></div>
             <table class="posts-table">
-                <caption class="sr-only">Original posts and quote posts, newest first. Select a title to read the original post.</caption>
+                <caption class="sr-only">Original posts and quote posts, most likes first. Select a title to read the original post.</caption>
                 <thead><tr>
                     <th scope="col" data-sort="title" aria-sort="none"><button type="button" disabled>Title <span class="sort-arrow" aria-hidden="true"></span></button></th>
-                    <th scope="col" data-sort="likes" aria-sort="none"><button type="button" disabled>Liked by <span class="sort-arrow" aria-hidden="true"></span></button></th>
-                    <th scope="col" data-sort="year" aria-sort="descending"><button type="button" disabled>Year <span class="sort-arrow" aria-hidden="true">↓</span></button></th>
+                    <th scope="col" data-sort="likes" aria-sort="descending"><button type="button" disabled>Liked by <span class="sort-arrow" aria-hidden="true">↓</span></button></th>
+                    <th scope="col" data-sort="year" aria-sort="none"><button type="button" disabled>Year <span class="sort-arrow" aria-hidden="true"></span></button></th>
                 </tr></thead>
                 <tbody id="post-rows">
-                    {% assign newest_posts = scholar.posts | sort: 'id' | reverse %}{% for post in newest_posts %}
+                    {% for post in scholar.posts %}
                     <tr data-author="{{ post.author_name | default: 'Sarthak Bhagat' | escape }}" data-kind="{{ post.kind | default: 'post' }}" data-id="{{ post.id }}" data-title="{{ post.title | escape }}" data-text="{{ post.text | escape }}" data-year="{{ post.year }}" data-date="{{ post.date }}" data-likes="{{ post.likes }}" data-url="{{ post.url }}">
                         <td class="post-description"><a class="post-title" href="{{ post.url }}" target="_blank" rel="noopener noreferrer">{{ post.title | escape }}</a><p class="post-author">{{ post.author_name | default: "S Bhagat" | escape }}</p><p class="post-venue">{% if post.kind == "quote" %}Quote post{% else %}X post{% endif %} · {{ post.date | date: '%b %-d, %Y' }}</p></td>
                         <td class="post-likes"><a href="{{ post.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ post.likes }} likes. Open original post.">{% if post.likes != nil %}{{ post.likes }}{% else %}—{% endif %}</a></td>

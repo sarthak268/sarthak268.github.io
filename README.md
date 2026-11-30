@@ -58,7 +58,8 @@ The workflow commits snapshots and refresh health, then explicitly requests a Pa
 (commits made with `GITHUB_TOKEN` do not trigger a Pages build on their own).
 Post failures leave the existing data available, publish a refresh warning, and
 appear in Actions. Sidebar failures retain its previous dated snapshot.
-Posts are displayed newest first; column headers still allow sorting by likes.
+Posts are displayed by likes, highest first; ties favor newer posts. Column
+headers still allow sorting by date or title.
 
 To refresh only the post index:
 

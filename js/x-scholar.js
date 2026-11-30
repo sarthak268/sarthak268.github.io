@@ -28,7 +28,7 @@
   }
   const pageSize = 20;
   let limit = pageSize;
-  let sortKey = 'year';
+  let sortKey = 'likes';
   let descending = true;
   let filtered = [];
 
