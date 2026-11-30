@@ -53,16 +53,17 @@ class InteractionsTest(unittest.TestCase):
         self.assertIsNone(make_post({'author': ALICE}, OWNER))
         self.assertIsNone(make_post({'author': {'screen_name': OWNER}, 'replying_to': ALICE}, OWNER))
 
-    def test_owner_repost_preserves_author_and_does_not_inflate_metrics(self):
+    def test_plain_repost_excluded_but_own_quote_included(self):
         raw = {'id': '300', 'author': ALICE, 'reposted_by': {'screen_name': OWNER},
-               'text': 'A shared post', 'created_timestamp': 1796000000, 'likes': 5000}
-        post = make_post(raw, OWNER)
-        self.assertEqual(post['kind'], 'repost')
-        self.assertEqual(post['author_name'], 'Alice Example')
-        self.assertEqual(post['url'], 'https://x.com/Alice/status/300')
-        self.assertEqual(metrics([post]), {'likes': 0, 'h_index': 0, 'i10_index': 0})
-        raw['reposted_by']['screen_name'] = 'someone_else'
+               'text': 'A shared post', 'created_timestamp': 1796000000, 'likes': 50}
         self.assertIsNone(make_post(raw, OWNER))
+        quote = {**raw, 'author': {'screen_name': OWNER}, 'reposted_by': None,
+                 'text': 'My commentary', 'quote': {'id': '200', 'author': ALICE}}
+        post = make_post(quote, OWNER)
+        self.assertEqual(post['kind'], 'quote')
+        self.assertEqual(post['url'], 'https://x.com/owner/status/300')
+        self.assertEqual(post['text'], 'My commentary')
+        self.assertEqual(metrics([post])['likes'], 50)
 
     def test_missing_parent_is_not_fabricated(self):
         self.assertEqual(outgoing_from_status({'id': '200', 'author': {'screen_name': OWNER},
@@ -172,15 +173,17 @@ class TimelineTest(unittest.TestCase):
             result = collect_snapshot(OWNER, previous=previous, root=Path(directory))
         self.assertEqual([p['id'] for p in result['posts']], ['100'])
 
-    def test_timeline_repost_is_retained_without_losing_ownership_evidence(self):
+    def test_reposts_removed_from_timeline_and_previous_archive(self):
         repost = {**self.raw('300'), 'author': ALICE, 'reposted_by': {'screen_name': OWNER}}
+        previous = {'handle': OWNER, 'posts': [
+            {**make_post(self.raw('300'), OWNER), 'kind': 'repost', 'author_handle': 'Alice'}]}
         with tempfile.TemporaryDirectory() as directory, patch('update_x_scholar.fetch', side_effect=[
-            {'user': {'name': OWNER}}, {'results': [repost]}
+            {'user': {'name': OWNER}}, {'results': [repost, self.raw('100')]},
+            {'tweet': self.raw('100')}
         ]):
-            result = collect_snapshot(OWNER, root=Path(directory))
-        self.assertEqual(result['posts'][0]['kind'], 'repost')
-        self.assertEqual(result['post_count'], 1)
-        self.assertEqual(result['metrics']['likes'], 0)
+            result = collect_snapshot(OWNER, previous=previous, root=Path(directory))
+        self.assertEqual([p['id'] for p in result['posts']], ['100'])
+        self.assertEqual(result['metrics']['likes'], 3)
 
     def test_first_page_failure_does_not_claim_freshness(self):
         with patch('update_x_scholar.fetch', side_effect=[

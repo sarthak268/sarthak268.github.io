@@ -95,7 +95,7 @@ permalink: /x-scholar/
             <div class="snapshot-note">
                 <p><span class="snapshot-dot" aria-hidden="true"></span> {{ scholar.post_count }} posts indexed</p>
                 <p>Snapshot: <time datetime="{{ scholar.updated_date }}">{{ scholar.updated_date | date: '%b %-d, %Y' }}</time></p>
-                <p class="scope-note">Original posts, quote posts, and reposts. Replies excluded. Profile metrics count only your own posts. Dates and likes on reposts belong to the original post.</p>
+                <p class="scope-note">Original posts and quote posts. Replies and plain reposts excluded. Metrics describe your own posts.</p>
             </div>
             <nav class="profile-links" aria-label="More from Sarthak">
                 <a href="https://scholar.google.com/citations?user=SLRQlXEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar, the real thing ↗</a>
@@ -112,7 +112,7 @@ permalink: /x-scholar/
             </form>
             <div class="post-results-bar"><p id="post-result-count" role="status" aria-live="polite">{{ scholar.post_count }} posts</p><button id="clear-filters" type="button" hidden>Clear filters</button></div>
             <table class="posts-table">
-                <caption class="sr-only">X posts and reposts, newest original publication first. Select a title to read the original post.</caption>
+                <caption class="sr-only">Original posts and quote posts, newest first. Select a title to read the original post.</caption>
                 <thead><tr>
                     <th scope="col" data-sort="title" aria-sort="none"><button type="button" disabled>Title <span class="sort-arrow" aria-hidden="true"></span></button></th>
                     <th scope="col" data-sort="likes" aria-sort="none"><button type="button" disabled>Liked by <span class="sort-arrow" aria-hidden="true"></span></button></th>
@@ -121,7 +121,7 @@ permalink: /x-scholar/
                 <tbody id="post-rows">
                     {% assign newest_posts = scholar.posts | sort: 'id' | reverse %}{% for post in newest_posts %}
                     <tr data-author="{{ post.author_name | default: 'Sarthak Bhagat' | escape }}" data-kind="{{ post.kind | default: 'post' }}" data-id="{{ post.id }}" data-title="{{ post.title | escape }}" data-text="{{ post.text | escape }}" data-year="{{ post.year }}" data-date="{{ post.date }}" data-likes="{{ post.likes }}" data-url="{{ post.url }}">
-                        <td class="post-description"><a class="post-title" href="{{ post.url }}" target="_blank" rel="noopener noreferrer">{{ post.title | escape }}</a><p class="post-author">{{ post.author_name | default: "S Bhagat" | escape }}{% if post.kind == "repost" %} · Reposted by Sarthak{% endif %}</p><p class="post-venue">{% if post.kind == "repost" %}Original post{% else %}X post{% endif %} · {{ post.date | date: '%b %-d, %Y' }}</p></td>
+                        <td class="post-description"><a class="post-title" href="{{ post.url }}" target="_blank" rel="noopener noreferrer">{{ post.title | escape }}</a><p class="post-author">{{ post.author_name | default: "S Bhagat" | escape }}</p><p class="post-venue">{% if post.kind == "quote" %}Quote post{% else %}X post{% endif %} · {{ post.date | date: '%b %-d, %Y' }}</p></td>
                         <td class="post-likes"><a href="{{ post.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ post.likes }} likes. Open original post.">{% if post.likes != nil %}{{ post.likes }}{% else %}—{% endif %}</a></td>
                         <td class="post-year">{{ post.year }}</td>
                     </tr>

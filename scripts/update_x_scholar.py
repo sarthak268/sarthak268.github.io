@@ -56,12 +56,11 @@ def make_post(raw, handle):
         return None
     author = raw.get('author') or {}
     author_handle = author.get('screen_name', '')
-    reposted = (raw.get('reposted_by') or {}).get('screen_name', '').lower() == handle.lower()
-    if author_handle.lower() != handle.lower() and not reposted:
+    if author_handle.lower() != handle.lower():
         return None
     if not re.fullmatch(r'[A-Za-z0-9_]{1,15}', author_handle):
         return None
-    if not reposted and (raw.get('replying_to') or raw.get('replying_to_status')):
+    if raw.get('replying_to') or raw.get('replying_to_status'):
         return None
     text = raw.get('text', '').strip()
     if not text or not re.fullmatch(r'\d+', str(raw.get('id', ''))):
@@ -80,7 +79,7 @@ def make_post(raw, handle):
     likes = likes if isinstance(likes, int) and likes >= 0 else None
     return {
         'id': str(raw['id']), 'url': f'https://x.com/{author_handle}/status/{raw["id"]}',
-        'kind': 'repost' if reposted else 'post',
+        'kind': 'quote' if raw.get('quote') else 'post',
         'author_handle': author_handle, 'author_name': author.get('name') or author_handle,
         'text': text, 'title': title, 'date': date.date().isoformat(), 'year': date.year,
         'likes': likes, 'reposts': raw.get('reposts', raw.get('retweets')),
@@ -96,7 +95,8 @@ def collect_snapshot(handle, max_pages=30, previous=None, root=ROOT):
     now = dt.datetime.now(dt.timezone.utc)
     warnings = []
     posts = {post['id']: dict(post, refreshed_at=post.get('refreshed_at', previous.get('updated_at')))
-             for post in previous.get('posts', [])}
+             for post in previous.get('posts', [])
+             if post.get('kind') != 'repost' and post.get('author_handle', handle).lower() == handle.lower()}
     old_ids = set(posts)
     refreshed_ids = set()
     outgoing = {}
@@ -136,7 +136,7 @@ def collect_snapshot(handle, max_pages=30, previous=None, root=ROOT):
                 post['refreshed_at'] = now.isoformat()
                 posts[post['id']] = post
                 refreshed_ids.add(post['id'])
-        print(f'Page {page + 1}: {len(results)} timeline entries; {len(posts)} posts and reposts indexed.', flush=True)
+        print(f'Page {page + 1}: {len(results)} timeline entries; {len(posts)} original and quote posts indexed.', flush=True)
         next_cursor = (data.get('cursor') or {}).get('bottom')
         if not results or not next_cursor:
             complete = True
@@ -154,8 +154,6 @@ def collect_snapshot(handle, max_pages=30, previous=None, root=ROOT):
     # Activity pages sometimes omit reply metadata. Verify newly discovered posts
     # against their individual status before admitting them to the archive.
     for post_id in sorted(set(posts) - old_ids):
-        if posts[post_id].get('kind') == 'repost':
-            continue  # Repost ownership is evidenced by the timeline, not the original status.
         try:
             post = make_post(fetch('/' + handle + '/status/' + post_id)['tweet'], handle)
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, RuntimeError) as error:
@@ -209,7 +207,7 @@ def collect_snapshot(handle, max_pages=30, previous=None, root=ROOT):
         'followers': profile.get('followers'), 'updated_at': now.isoformat(),
         'updated_date': now.date().isoformat(), 'since_year': since_year,
         'source': API, 'timeline_exhausted': complete,
-        'scope': 'Original posts, quote posts, and evidenced reposts. Own replies excluded; metrics exclude reposts. Previously indexed posts are retained with their last-known engagement.',
+        'scope': 'Original posts and quote posts by the profile owner. Replies and plain reposts excluded. Previously indexed posts are retained with their last-known engagement.',
         'refresh': {'status': 'partial' if warnings or not complete else 'ok',
                     'new_posts': len(set(posts) - old_ids), 'refreshed_posts': len(refreshed_ids),
                     'retained_posts': len(set(posts) - refreshed_ids), 'warnings': warnings},

@@ -67,9 +67,9 @@ python3 scripts/update_x_scholar.py
 ```
 
 The updater uses the public FxTwitter API and writes `_data/x_scholar.json`
-atomically. Own replies are excluded. Reposts require explicit timeline evidence
-that the profile owner reposted them and display the original author, date, and
-likes. Profile metrics and incoming interactions exclude reposts. The page remains available if the API is unavailable;
+atomically. Only original posts and quote posts authored by the profile owner
+are included. Replies and plain reposts are excluded, including from the retained
+archive. The page remains available if the API is unavailable;
 statistics only change when the snapshot is refreshed and the site is rebuilt.
 Pinned or otherwise omitted posts can be retained across refreshes by adding
 their status IDs to `_data/x_scholar_includes.json`.
