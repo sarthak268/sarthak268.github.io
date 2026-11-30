@@ -500,6 +500,30 @@
     "type": "visited"
   },
   {
+    "lat": 35.1053,
+    "lng": -106.6464,
+    "name": "Albuquerque",
+    "region": "New Mexico",
+    "type": "visited"
+  },
+  {
+    "lat": 36.3871,
+    "lng": -105.5808,
+    "name": "Taos",
+    "region": "New Mexico",
+    "type": "visited"
+  },
+  {
+    "lat": 32.884,
+    "lng": -105.9623,
+    "name": "Alamogordo",
+    "region": "New Mexico",
+    "type": "visited",
+    "national_parks": [
+      "White Sands"
+    ]
+  },
+  {
     "lat": 40.7128,
     "lng": -74.006,
     "name": "New York City",
