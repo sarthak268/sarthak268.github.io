@@ -51,10 +51,14 @@ Refresh both snapshots locally with:
 python3 scripts/refresh_x_scholar.py
 ```
 
-Both collectors must succeed before either published snapshot is replaced. The
-workflow commits only the two data files, then explicitly requests a Pages build
+Fresh posts publish independently of the people sidebar. Failed older timeline
+pages retain previously indexed posts and their last-known engagement; a failed
+first page leaves the post snapshot unchanged. Transient API errors are retried.
+The workflow commits snapshots and refresh health, then explicitly requests a Pages build
 (commits made with `GITHUB_TOKEN` do not trigger a Pages build on their own).
-Failures leave the existing website data available and appear in Actions.
+Post failures leave the existing data available, publish a refresh warning, and
+appear in Actions. Sidebar failures retain its previous dated snapshot.
+Posts are displayed newest first; column headers still allow sorting by likes.
 
 To refresh only the post index:
 
@@ -63,8 +67,9 @@ python3 scripts/update_x_scholar.py
 ```
 
 The updater uses the public FxTwitter API and writes `_data/x_scholar.json`
-atomically. Replies and reposts are excluded, and each post is checked against
-the profile's handle. The page remains available if the API is unavailable;
+atomically. Own replies are excluded. Reposts require explicit timeline evidence
+that the profile owner reposted them and display the original author, date, and
+likes. Profile metrics and incoming interactions exclude reposts. The page remains available if the API is unavailable;
 statistics only change when the snapshot is refreshed and the site is rebuilt.
 Pinned or otherwise omitted posts can be retained across refreshes by adding
 their status IDs to `_data/x_scholar_includes.json`.

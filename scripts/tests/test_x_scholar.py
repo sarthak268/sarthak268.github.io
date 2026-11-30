@@ -6,10 +6,11 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import urllib.parse
+import urllib.error
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from refresh_x_scholar import refresh
-from update_x_scholar import make_post
+from update_x_scholar import make_post, collect_snapshot, fetch, metrics
 from update_x_scholar_people import collect_events
 from x_scholar_interactions import aggregate, interaction, outgoing_from_status
 from x_scholar_x_api import authorization, collect_likes
@@ -48,9 +49,20 @@ class InteractionsTest(unittest.TestCase):
         self.assertEqual((person['incoming'], person['outgoing']), (1, 1))
         self.assertEqual(person['name'], 'Alice Example')
 
-    def test_post_index_still_excludes_replies_and_reposts(self):
+    def test_post_index_excludes_own_replies_and_unattributed_other_posts(self):
         self.assertIsNone(make_post({'author': ALICE}, OWNER))
         self.assertIsNone(make_post({'author': {'screen_name': OWNER}, 'replying_to': ALICE}, OWNER))
+
+    def test_owner_repost_preserves_author_and_does_not_inflate_metrics(self):
+        raw = {'id': '300', 'author': ALICE, 'reposted_by': {'screen_name': OWNER},
+               'text': 'A shared post', 'created_timestamp': 1796000000, 'likes': 5000}
+        post = make_post(raw, OWNER)
+        self.assertEqual(post['kind'], 'repost')
+        self.assertEqual(post['author_name'], 'Alice Example')
+        self.assertEqual(post['url'], 'https://x.com/Alice/status/300')
+        self.assertEqual(metrics([post]), {'likes': 0, 'h_index': 0, 'i10_index': 0})
+        raw['reposted_by']['screen_name'] = 'someone_else'
+        self.assertIsNone(make_post(raw, OWNER))
 
     def test_missing_parent_is_not_fabricated(self):
         self.assertEqual(outgoing_from_status({'id': '200', 'author': {'screen_name': OWNER},
@@ -98,31 +110,127 @@ class LikesTest(unittest.TestCase):
 
 
 class RefreshTest(unittest.TestCase):
-    def test_second_collector_failure_keeps_both_old_snapshots(self):
+    def test_sidebar_failure_publishes_posts_and_preserves_sidebar(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / '_data').mkdir()
             for name in ['x_scholar.json', 'x_scholar_people.json']:
                 (root / '_data' / name).write_text('previous snapshot')
-            def run(command, check):
+            def run(command, check, timeout):
                 if 'update_x_scholar_people.py' in command[1]:
                     raise subprocess.CalledProcessError(1, command)
                 Path(command[-1]).write_text(json.dumps({'handle': OWNER, 'posts': [{'id': '1'}]}))
-            with self.assertRaises(subprocess.CalledProcessError):
-                refresh(root=root, run=run)
-            for name in ['x_scholar.json', 'x_scholar_people.json']:
-                self.assertEqual((root / '_data' / name).read_text(), 'previous snapshot')
+            refresh(root=root, run=run)
+            self.assertEqual(json.loads((root / '_data/x_scholar.json').read_text())['posts'][0]['id'], '1')
+            self.assertEqual((root / '_data/x_scholar_people.json').read_text(), 'previous snapshot')
+            health = json.loads((root / '_data/x_scholar_refresh.json').read_text())
+            self.assertEqual((health['posts'], health['people']), ('ok', 'failed'))
 
     def test_success_promotes_both_snapshots(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / '_data').mkdir()
-            def run(command, check):
+            def run(command, check, timeout):
                 key = 'people' if 'update_x_scholar_people.py' in command[1] else 'posts'
                 Path(command[-1]).write_text(json.dumps({'handle': OWNER, key: [{'id': '1'}]}))
             refresh(root=root, run=run)
             self.assertEqual(json.loads((root / '_data/x_scholar_people.json').read_text())['handle'], OWNER)
 
+
+
+class TimelineTest(unittest.TestCase):
+    def raw(self, post_id):
+        return {'id': post_id, 'author': {'screen_name': OWNER},
+                'text': 'A post', 'created_timestamp': 1796000000, 'likes': 3}
+
+    @patch('update_x_scholar.time.sleep')
+    def test_old_page_failure_keeps_new_and_cached_posts(self, _sleep):
+        old = make_post(self.raw('100'), OWNER)
+        previous = {'handle': OWNER, 'updated_at': '2026-11-26T00:00:00Z', 'posts': [old]}
+        with tempfile.TemporaryDirectory() as directory, patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}},
+            {'results': [self.raw('200')], 'cursor': {'bottom': 'older'}},
+            urllib.error.HTTPError('url', 404, 'Not found', {}, None),
+            {'tweet': self.raw('200')},
+        ]):
+            result = collect_snapshot(OWNER, previous=previous, root=Path(directory))
+        self.assertEqual({p['id'] for p in result['posts']}, {'100', '200'})
+        self.assertEqual(result['refresh']['new_posts'], 1)
+        self.assertEqual(result['refresh']['retained_posts'], 1)
+        self.assertEqual(result['refresh']['status'], 'partial')
+        self.assertFalse(result['timeline_exhausted'])
+        cached = next(p for p in result['posts'] if p['id'] == '100')
+        self.assertEqual(cached['refreshed_at'], previous['updated_at'])
+
+    def test_individual_status_catches_missing_reply_metadata(self):
+        previous = {'handle': OWNER, 'posts': [make_post(self.raw('100'), OWNER)]}
+        with tempfile.TemporaryDirectory() as directory, patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}},
+            {'results': [self.raw('100'), self.raw('200')]},
+            {'tweet': {**self.raw('200'), 'replying_to': 'someone'}},
+        ]):
+            result = collect_snapshot(OWNER, previous=previous, root=Path(directory))
+        self.assertEqual([p['id'] for p in result['posts']], ['100'])
+
+    def test_timeline_repost_is_retained_without_losing_ownership_evidence(self):
+        repost = {**self.raw('300'), 'author': ALICE, 'reposted_by': {'screen_name': OWNER}}
+        with tempfile.TemporaryDirectory() as directory, patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}}, {'results': [repost]}
+        ]):
+            result = collect_snapshot(OWNER, root=Path(directory))
+        self.assertEqual(result['posts'][0]['kind'], 'repost')
+        self.assertEqual(result['post_count'], 1)
+        self.assertEqual(result['metrics']['likes'], 0)
+
+    def test_first_page_failure_does_not_claim_freshness(self):
+        with patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}}, RuntimeError('unavailable')
+        ]), self.assertRaisesRegex(RuntimeError, 'Recent timeline unavailable'):
+            collect_snapshot(OWNER)
+
+    def test_empty_timeline_does_not_replace_archive(self):
+        with patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}}, {'results': []}
+        ]), self.assertRaisesRegex(RuntimeError, 'No original posts returned'):
+            collect_snapshot(OWNER)
+
+    @patch('update_x_scholar.time.sleep')
+    def test_repeated_cursor_preserves_archive_and_marks_partial(self, _sleep):
+        with tempfile.TemporaryDirectory() as directory, patch('update_x_scholar.fetch', side_effect=[
+            {'user': {'name': OWNER}},
+            {'results': [self.raw('200')], 'cursor': {'bottom': 'same'}},
+            {'results': [self.raw('200')], 'cursor': {'bottom': 'same'}},
+            {'tweet': self.raw('200')},
+        ]):
+            result = collect_snapshot(OWNER, root=Path(directory))
+        self.assertEqual(result['post_count'], 1)
+        self.assertEqual(result['refresh']['status'], 'partial')
+        self.assertIn('repeated cursor', result['refresh']['warnings'][0])
+
+    @patch('update_x_scholar.time.sleep')
+    def test_retry_transient_404(self, sleep):
+        from io import StringIO
+        with patch('update_x_scholar.urllib.request.urlopen', side_effect=[
+            urllib.error.HTTPError('url', 404, 'Not found', {}, None),
+            StringIO('{"code":200,"results":[]}')
+        ]) as request:
+            self.assertEqual(fetch('/test')['results'], [])
+        self.assertEqual(request.call_count, 2)
+        sleep.assert_called_once_with(1)
+
+    def test_post_failure_preserves_snapshots_and_records_failure(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / '_data').mkdir()
+            for name in ('x_scholar.json', 'x_scholar_people.json'):
+                (root / '_data' / name).write_text('previous snapshot')
+            def run(command, **kwargs):
+                raise subprocess.CalledProcessError(1, command)
+            with self.assertRaises(subprocess.CalledProcessError):
+                refresh(root=root, run=run)
+            for name in ('x_scholar.json', 'x_scholar_people.json'):
+                self.assertEqual((root / '_data' / name).read_text(), 'previous snapshot')
+            self.assertEqual(json.loads((root / '_data/x_scholar_refresh.json').read_text())['posts'], 'failed')
 
 if __name__ == '__main__':
     unittest.main()

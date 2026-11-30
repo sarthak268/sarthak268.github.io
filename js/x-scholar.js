@@ -21,9 +21,14 @@
     avatar.addEventListener('error', showInitials, { once: true });
     if (avatar.complete && !avatar.naturalWidth) showInitials();
   });
+  const freshness = document.getElementById('refresh-status');
+  if (freshness && Date.now() - Date.parse(freshness.dataset.updatedAt) > 36 * 60 * 60 * 1000) {
+    freshness.textContent = 'Updates are delayed. Showing posts last checked ' +
+      new Date(freshness.dataset.updatedAt).toLocaleDateString() + '. View the profile on X for the latest posts.';
+  }
   const pageSize = 20;
   let limit = pageSize;
-  let sortKey = 'likes';
+  let sortKey = 'year';
   let descending = true;
   let filtered = [];
 
@@ -99,8 +104,8 @@
     return '"' + text.replaceAll('"', '""') + '"';
   }
   document.getElementById('post-export').addEventListener('click', () => {
-    const data = [['Text', 'Author', 'Date', 'Likes', 'URL'], ...filtered.map(row =>
-      [row.dataset.text, 'Sarthak Bhagat', row.dataset.date, row.dataset.likes, row.dataset.url])];
+    const data = [['Text', 'Author', 'Type', 'Date', 'Likes', 'URL'], ...filtered.map(row =>
+      [row.dataset.text, row.dataset.author, row.dataset.kind, row.dataset.date, row.dataset.likes, row.dataset.url])];
     const csv = '\ufeff' + data.map(row => row.map(csvCell).join(',')).join('\r\n');
     const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
     const download = document.createElement('a');

@@ -133,7 +133,8 @@ def main():
     snapshot = json.loads(args.snapshot.read_text())
     owner = snapshot['handle']
     jobs = []
-    for post in snapshot['posts']:
+    original_posts = [post for post in snapshot['posts'] if post.get('kind') != 'repost']
+    for post in original_posts:
         if (post.get('replies') or 0) > 0:
             jobs.append(('replies', post['id']))
         if (post.get('reposts') or 0) > 0:
@@ -152,7 +153,7 @@ def main():
     events.extend(snapshot.get('outgoing_interactions', []))
     replies, reply_coverage = fetch_outgoing_replies(owner, args.timeline_pages)
     events.extend(replies)
-    likes, like_coverage = collect_likes(owner, snapshot['posts'], args.max_pages, args.likes_post_limit)
+    likes, like_coverage = collect_likes(owner, original_posts, args.max_pages, args.likes_post_limit)
     events.extend(likes)
     people = aggregate(events)
     if not people:
@@ -163,7 +164,7 @@ def main():
             coverage[response['kind']] += 1
     now = dt.datetime.now(dt.timezone.utc)
     data = {'handle': owner, 'updated_at': now.isoformat(), 'updated_date': now.date().isoformat(),
-            'posts_considered': len(snapshot['posts']), 'people_found': len(people),
+            'posts_considered': len(original_posts), 'people_found': len(people),
             'lists_checked': len(responses), 'lists_available': dict(coverage),
             'scope': 'Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.',
             'ranking': 'Deduplicated interactions in both directions; ties favor mutual interactions, then handle.',

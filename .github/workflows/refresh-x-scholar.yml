@@ -34,6 +34,8 @@ jobs:
       - name: Test collectors
         run: python3 -m unittest discover -s scripts/tests -v
       - name: Refresh posts and interactions
+        id: refresh
+        continue-on-error: true
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
@@ -42,7 +44,7 @@ jobs:
         run: python3 scripts/refresh_x_scholar.py
       - name: Commit snapshots
         run: |
-          git add _data/x_scholar.json _data/x_scholar_people.json
+          git add _data/x_scholar.json _data/x_scholar_people.json _data/x_scholar_refresh.json
           if git diff --cached --quiet; then
             exit 0
           fi
@@ -57,3 +59,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Report failed post refresh
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
