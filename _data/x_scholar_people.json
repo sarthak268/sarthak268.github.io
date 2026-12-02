@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-01T02:41:47.094304+00:00",
-  "updated_date": "2026-12-01",
+  "updated_at": "2026-12-02T03:08:05.648310+00:00",
+  "updated_date": "2026-12-02",
   "posts_considered": 153,
-  "people_found": 454,
+  "people_found": 452,
   "lists_checked": 149,
   "lists_available": {
     "replies": 51,
@@ -12,8 +12,8 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": true,
-    "pages": 4,
+    "available": false,
+    "pages": 0,
     "complete": false,
     "error": true
   },
@@ -2559,7 +2559,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -2704,44 +2704,6 @@
           "post_id": "2110384227837751680",
           "id": "2110428526407258165",
           "url": "https://x.com/sarthak__bhagat/status/2110428526407258165"
-        }
-      ]
-    },
-    {
-      "handle": "bercankilic",
-      "name": "Bercan",
-      "profile_url": "https://x.com/bercankilic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2076603421260419072/nMCg2Bl5_200x200.jpg",
-      "initials": "B",
-      "interaction_count": 3,
-      "post_count": 2,
-      "incoming": 3,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 2,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "1968742625369809366",
-          "id": "1970310213875253381",
-          "url": "https://x.com/bercankilic/status/1970310213875253381"
-        },
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "1954967372646986050",
-          "id": "1970310523561332936",
-          "url": "https://x.com/bercankilic/status/1970310523561332936"
-        },
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "1954967372646986050",
-          "id": "1954967372646986050",
-          "url": "https://x.com/sarthak__bhagat/status/1954967372646986050"
         }
       ]
     },
@@ -4162,7 +4124,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
@@ -8475,30 +8437,6 @@
       ]
     },
     {
-      "handle": "jkumarsharma998",
-      "name": "Jitendra Kumar Sharma",
-      "profile_url": "https://x.com/jkumarsharma998",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1961791082003668992/_QKdZeuN_normal.jpg",
-      "initials": "JK",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 0,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "1801118423767797790",
-          "id": "1801118423767797790",
-          "url": "https://x.com/sarthak__bhagat/status/1801118423767797790"
-        }
-      ]
-    },
-    {
       "handle": "johnjnay",
       "name": "John Nay",
       "profile_url": "https://x.com/johnjnay",
@@ -8548,7 +8486,7 @@
     },
     {
       "handle": "josancamon19",
-      "name": "Joan Cabezas",
+      "name": "Joan Cabezas (NeurIPS 2026, Atlanta)",
       "profile_url": "https://x.com/josancamon19",
       "avatar_url": "https://pbs.twimg.com/profile_images/1976497202802593792/Y87vwKUU_200x200.jpg",
       "initials": "JC",
