@@ -1,7 +1,7 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-02T03:08:05.648310+00:00",
-  "updated_date": "2026-12-02",
+  "updated_at": "2026-12-03T07:54:28.429910+00:00",
+  "updated_date": "2026-12-03",
   "posts_considered": 153,
   "people_found": 452,
   "lists_checked": 149,
@@ -12,8 +12,8 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
+    "available": true,
+    "pages": 13,
     "complete": false,
     "error": true
   },
@@ -2559,7 +2559,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -8773,9 +8773,9 @@
       ]
     },
     {
-      "handle": "kunmath00",
+      "handle": "kunmath",
       "name": "Kunal",
-      "profile_url": "https://x.com/kunmath00",
+      "profile_url": "https://x.com/kunmath",
       "avatar_url": "https://pbs.twimg.com/profile_images/2065153592697470976/_KsFtXXI_200x200.jpg",
       "initials": "K",
       "interaction_count": 1,
@@ -8792,7 +8792,7 @@
           "direction": "incoming",
           "post_id": "2125928682112123038",
           "id": "2126187485357363429",
-          "url": "https://x.com/kunmath00/status/2126187485357363429"
+          "url": "https://x.com/kunmath/status/2126187485357363429"
         }
       ]
     },
@@ -8800,7 +8800,7 @@
       "handle": "kylensorensen",
       "name": "Kyle Sorensen",
       "profile_url": "https://x.com/kylensorensen",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2118831891818438656/vh18d87p_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128265380137480193/hR0npbw1_200x200.jpg",
       "initials": "KS",
       "interaction_count": 1,
       "post_count": 1,
