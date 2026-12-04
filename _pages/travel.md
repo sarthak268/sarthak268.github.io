@@ -4,7 +4,7 @@ title:      My Travel Diary
 permalink:  /travel/
 ---
 
-<link rel="stylesheet" href="{{ '/css/travel.css' | relative_url }}?v=screen-markers-3">
+<link rel="stylesheet" href="{{ '/css/travel.css' | relative_url }}?v=screen-markers-4">
 
 <div class="travel-intro">
   <p>Here's everywhere I've wandered so far. Still plenty of pins left to drop.</p>
