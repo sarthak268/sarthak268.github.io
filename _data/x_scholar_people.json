@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-03T07:54:28.429910+00:00",
-  "updated_date": "2026-12-03",
+  "updated_at": "2026-12-04T08:05:02.127532+00:00",
+  "updated_date": "2026-12-04",
   "posts_considered": 153,
-  "people_found": 452,
+  "people_found": 454,
   "lists_checked": 149,
   "lists_available": {
     "replies": 51,
@@ -12,8 +12,8 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": true,
-    "pages": 13,
+    "available": false,
+    "pages": 0,
     "complete": false,
     "error": true
   },
@@ -2708,6 +2708,44 @@
       ]
     },
     {
+      "handle": "bercankilic",
+      "name": "Bercan",
+      "profile_url": "https://x.com/bercankilic",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_200x200.jpg",
+      "initials": "B",
+      "interaction_count": 3,
+      "post_count": 2,
+      "incoming": 3,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 2,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1968742625369809366",
+          "id": "1970310213875253381",
+          "url": "https://x.com/bercankilic/status/1970310213875253381"
+        },
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1954967372646986050",
+          "id": "1970310523561332936",
+          "url": "https://x.com/bercankilic/status/1970310523561332936"
+        },
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "1954967372646986050",
+          "id": "1954967372646986050",
+          "url": "https://x.com/sarthak__bhagat/status/1954967372646986050"
+        }
+      ]
+    },
+    {
       "handle": "boardyai",
       "name": "Boardy",
       "profile_url": "https://x.com/boardyai",
@@ -3130,7 +3168,7 @@
     },
     {
       "handle": "debsarkar_sayan",
-      "name": "Sayan Deb Sarkar ✈️ NeurIPS 2026",
+      "name": "Sayan Deb Sarkar ✈️ NeurIPS 2026 🇫🇷",
       "profile_url": "https://x.com/debsarkar_sayan",
       "avatar_url": "https://pbs.twimg.com/profile_images/2024225813256949760/jrlmcfTR_200x200.jpg",
       "initials": "SD",
@@ -6494,7 +6532,7 @@
     },
     {
       "handle": "CSProfKGD",
-      "name": "Kosta Derpanis",
+      "name": "Kosta Derpanis @ #NeurIPS2026 Sydney",
       "profile_url": "https://x.com/CSProfKGD",
       "avatar_url": "https://pbs.twimg.com/profile_images/2081105921774956544/j6KROvYJ_200x200.jpg",
       "initials": "KD",
@@ -8486,7 +8524,7 @@
     },
     {
       "handle": "josancamon19",
-      "name": "Joan Cabezas (NeurIPS 2026, Atlanta)",
+      "name": "Joan Cabezas @ NeurIPS Atlanta",
       "profile_url": "https://x.com/josancamon19",
       "avatar_url": "https://pbs.twimg.com/profile_images/1976497202802593792/Y87vwKUU_200x200.jpg",
       "initials": "JC",
@@ -9033,6 +9071,30 @@
           "post_id": "2017247941736767767",
           "id": "2017247941736767767",
           "url": "https://x.com/Literariium/status/2017247941736767767"
+        }
+      ]
+    },
+    {
+      "handle": "lkimnrv",
+      "name": "İlkim",
+      "profile_url": "https://x.com/lkimnrv",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2098315781264048133/6o6byahd_normal.jpg",
+      "initials": "İ",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "2125313332232262081",
+          "id": "2125313332232262081",
+          "url": "https://x.com/sarthak__bhagat/status/2125313332232262081"
         }
       ]
     },
