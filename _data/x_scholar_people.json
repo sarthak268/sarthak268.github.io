@@ -1,19 +1,19 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-04T08:05:02.127532+00:00",
+  "updated_at": "2026-12-04T21:01:52.607569+00:00",
   "updated_date": "2026-12-04",
   "posts_considered": 153,
   "people_found": 454,
   "lists_checked": 149,
   "lists_available": {
-    "replies": 51,
-    "reposts": 49
+    "reposts": 49,
+    "replies": 51
   },
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
+    "available": true,
+    "pages": 1,
     "complete": false,
     "error": true
   },
@@ -2559,7 +2559,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -2711,7 +2711,7 @@
       "handle": "bercankilic",
       "name": "Bercan",
       "profile_url": "https://x.com/bercankilic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_normal.jpg",
       "initials": "B",
       "interaction_count": 3,
       "post_count": 2,
@@ -4162,7 +4162,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
@@ -6887,6 +6887,30 @@
           "post_id": "1242125692851990528",
           "id": "1242125692851990528",
           "url": "https://x.com/dlowd/status/1242125692851990528"
+        }
+      ]
+    },
+    {
+      "handle": "dmthefounder",
+      "name": "DMtheFounder",
+      "profile_url": "https://x.com/dmthefounder",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2110801166657560576/KbsO1baG_200x200.png",
+      "initials": "D",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2122781374323315033",
+          "id": "2123766699472400693",
+          "url": "https://x.com/dmthefounder/status/2123766699472400693"
         }
       ]
     },
@@ -9623,30 +9647,6 @@
           "post_id": "2044980175654490385",
           "id": "2045004519352967541",
           "url": "https://x.com/mrloldev/status/2045004519352967541"
-        }
-      ]
-    },
-    {
-      "handle": "MrMaitra",
-      "name": "Dr S Maitra",
-      "profile_url": "https://x.com/MrMaitra",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2032230888965308416/H1MobOKm_normal.jpg",
-      "initials": "DS",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 0,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "2125928682112123038",
-          "id": "2125928682112123038",
-          "url": "https://x.com/sarthak__bhagat/status/2125928682112123038"
         }
       ]
     },
