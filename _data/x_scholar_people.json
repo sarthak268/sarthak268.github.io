@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-05T08:05:30.035717+00:00",
+  "updated_at": "2026-12-05T20:44:00.125827+00:00",
   "updated_date": "2026-12-05",
   "posts_considered": 153,
-  "people_found": 453,
+  "people_found": 454,
   "lists_checked": 149,
   "lists_available": {
     "replies": 51,
@@ -13,7 +13,7 @@
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 3,
+    "pages": 9,
     "complete": false,
     "error": true
   },
@@ -2711,7 +2711,7 @@
       "handle": "bercankilic",
       "name": "Bercan",
       "profile_url": "https://x.com/bercankilic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_200x200.jpg",
       "initials": "B",
       "interaction_count": 3,
       "post_count": 2,
@@ -4162,7 +4162,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
@@ -12431,6 +12431,30 @@
           "post_id": "2113300177910124670",
           "id": "2113335721692176614",
           "url": "https://x.com/viswesh_ngswmy/status/2113335721692176614"
+        }
+      ]
+    },
+    {
+      "handle": "VivekNairbx",
+      "name": "Vivek Nair",
+      "profile_url": "https://x.com/VivekNairbx",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2062487214374694912/MaotlDXH_200x200.jpg",
+      "initials": "VN",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2074245837593641028",
+          "id": "2077805051469291743",
+          "url": "https://x.com/VivekNairbx/status/2077805051469291743"
         }
       ]
     },
