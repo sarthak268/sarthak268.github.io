@@ -35,8 +35,8 @@ I also interned at the <a href="https://sutdbrain.wordpress.com/about/">SUTD Bra
         <div class="timeline-content">
 <div class="timeline-title"><a class="journey-logo-link" href="https://www.1x.tech/" aria-label="1X Technologies"><img class="journey-logo journey-logo-image journey-logo-1x-image" src="/img/logos/one-x-robot.png" alt="1X robot"></a><span class="journey-title-text">Research Engineer, <a href="https://www.1x.tech/">1X Technologies</a></span></div>
             <ul class="timeline-details">
-                <li>Contributor to Redwood AI (<a href="https://www.1x.tech/discover/redwood-mobility">blog</a>) - our end-to-end VLA-driven navigation stack</li>
-                <li>Contributor to 1X World Model (<a href="https://www.1x.tech/discover/world-model-self-learning">blog</a>) - video action generation model that predicts what happens next and how to get there</li>
+                <li>Redwood AI (<a href="https://www.1x.tech/discover/redwood-mobility">blog</a>) - our end-to-end VLA-driven navigation stack</li>
+                <li>1X World Model (<a href="https://www.1x.tech/discover/world-model-self-learning">blog</a>) - video action generation model that predicts what happens next and how to get there</li>
                 <!-- <li>RL for manipulation, WM inference stack, whole-body controller</li> -->
             </ul>
         </div>
