@@ -85,11 +85,3 @@
   .home-page .home-portrait { grid-column: 2; grid-row: 2 / span 2; }
   .post.home-page p.hero-intro, .home-page .hero-actions { grid-column: 1; }
 }
-
-/* Keep the robotics links together at desktop widths without clipping on mobile. */
-@media (min-width: 992px) {
-  .timeline-details .journey-robotics-links {
-    font-size: 12px;
-    letter-spacing: -.1px;
-  }
-}
