@@ -13,7 +13,7 @@ permalink: /
     </div>
     <figure class="home-portrait">
         <img class="portrait-photo" src="/img/me.jpg" alt="Sarthak Bhagat in the mountains" width="600" height="800" fetchpriority="high">
-        <figcaption>Curious about intelligence. And everything else.</figcaption>
+        <figcaption>Curious about intelligence and more.</figcaption>
     </figure>
 </section>
 
