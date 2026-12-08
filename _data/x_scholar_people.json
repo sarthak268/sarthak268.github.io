@@ -1,19 +1,19 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-08T02:21:26.276727+00:00",
+  "updated_at": "2026-12-08T18:50:27.157634+00:00",
   "updated_date": "2026-12-08",
   "posts_considered": 153,
-  "people_found": 454,
+  "people_found": 455,
   "lists_checked": 149,
   "lists_available": {
-    "replies": 51,
-    "reposts": 49
+    "reposts": 49,
+    "replies": 51
   },
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": true,
-    "pages": 4,
+    "available": false,
+    "pages": 0,
     "complete": false,
     "error": true
   },
@@ -1868,6 +1868,51 @@
       ]
     },
     {
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "profile_url": "https://x.com/elonmusk",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+      "initials": "EM",
+      "interaction_count": 4,
+      "post_count": 4,
+      "incoming": 0,
+      "outgoing": 4,
+      "likes": 0,
+      "quotes": 2,
+      "replies": 2,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "quotes",
+          "direction": "outgoing",
+          "post_id": "1972896662701101244",
+          "id": "1972903525991805232",
+          "url": "https://x.com/sarthak__bhagat/status/1972903525991805232"
+        },
+        {
+          "kind": "quotes",
+          "direction": "outgoing",
+          "post_id": "1985279182004420929",
+          "id": "1985821940112863488",
+          "url": "https://x.com/sarthak__bhagat/status/1985821940112863488"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "2020915259561869533",
+          "id": "2021028721352995087",
+          "url": "https://x.com/sarthak__bhagat/status/2021028721352995087"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "2130122440768733588",
+          "id": "2130140301088129190",
+          "url": "https://x.com/sarthak__bhagat/status/2130140301088129190"
+        }
+      ]
+    },
+    {
       "handle": "OpenAI",
       "name": "OpenAI",
       "profile_url": "https://x.com/OpenAI",
@@ -2711,7 +2756,7 @@
       "handle": "bercankilic",
       "name": "Bercan",
       "profile_url": "https://x.com/bercankilic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_200x200.jpg",
       "initials": "B",
       "interaction_count": 3,
       "post_count": 2,
@@ -2780,44 +2825,6 @@
           "post_id": "2122781374323315033",
           "id": "2122781716217807189",
           "url": "https://x.com/boardyai/status/2122781716217807189"
-        }
-      ]
-    },
-    {
-      "handle": "elonmusk",
-      "name": "Elon Musk",
-      "profile_url": "https://x.com/elonmusk",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
-      "initials": "EM",
-      "interaction_count": 3,
-      "post_count": 3,
-      "incoming": 0,
-      "outgoing": 3,
-      "likes": 0,
-      "quotes": 2,
-      "replies": 1,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "quotes",
-          "direction": "outgoing",
-          "post_id": "1972896662701101244",
-          "id": "1972903525991805232",
-          "url": "https://x.com/sarthak__bhagat/status/1972903525991805232"
-        },
-        {
-          "kind": "quotes",
-          "direction": "outgoing",
-          "post_id": "1985279182004420929",
-          "id": "1985821940112863488",
-          "url": "https://x.com/sarthak__bhagat/status/1985821940112863488"
-        },
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "2020915259561869533",
-          "id": "2021028721352995087",
-          "url": "https://x.com/sarthak__bhagat/status/2021028721352995087"
         }
       ]
     },
@@ -3168,7 +3175,7 @@
     },
     {
       "handle": "debsarkar_sayan",
-      "name": "Sayan Deb Sarkar ✈️ NeurIPS 2026 🇫🇷",
+      "name": "Sayan Deb Sarkar ✈️ NeurIPS Paris 🇫🇷",
       "profile_url": "https://x.com/debsarkar_sayan",
       "avatar_url": "https://pbs.twimg.com/profile_images/2024225813256949760/jrlmcfTR_200x200.jpg",
       "initials": "SD",
@@ -4162,7 +4169,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
@@ -8495,6 +8502,30 @@
           "post_id": "2122781374323315033",
           "id": "2122807925639151988",
           "url": "https://x.com/jishanarshaikh/status/2122807925639151988"
+        }
+      ]
+    },
+    {
+      "handle": "jkumarsharma998",
+      "name": "Jitendra Kumar Sharma",
+      "profile_url": "https://x.com/jkumarsharma998",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1961791082003668992/_QKdZeuN_normal.jpg",
+      "initials": "JK",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "1801118423767797790",
+          "id": "1801118423767797790",
+          "url": "https://x.com/sarthak__bhagat/status/1801118423767797790"
         }
       ]
     },
