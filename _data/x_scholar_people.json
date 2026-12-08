@@ -1,7 +1,7 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-07T08:37:52.108704+00:00",
-  "updated_date": "2026-12-07",
+  "updated_at": "2026-12-08T02:21:26.276727+00:00",
+  "updated_date": "2026-12-08",
   "posts_considered": 153,
   "people_found": 454,
   "lists_checked": 149,
@@ -13,7 +13,7 @@
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 2,
+    "pages": 4,
     "complete": false,
     "error": true
   },
@@ -2559,7 +2559,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -2711,7 +2711,7 @@
       "handle": "bercankilic",
       "name": "Bercan",
       "profile_url": "https://x.com/bercankilic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128612031943106561/cVTetO6o_normal.jpg",
       "initials": "B",
       "interaction_count": 3,
       "post_count": 2,
