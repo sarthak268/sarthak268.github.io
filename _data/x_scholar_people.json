@@ -1,8 +1,8 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-08T18:50:27.157634+00:00",
-  "updated_date": "2026-12-08",
-  "posts_considered": 153,
+  "updated_at": "2026-12-09T11:45:07.591552+00:00",
+  "updated_date": "2026-12-09",
+  "posts_considered": 154,
   "people_found": 455,
   "lists_checked": 149,
   "lists_available": {
@@ -12,8 +12,8 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
+    "available": true,
+    "pages": 2,
     "complete": false,
     "error": true
   },
@@ -2604,7 +2604,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -5674,6 +5674,30 @@
       ]
     },
     {
+      "handle": "AnthropicAI",
+      "name": "Anthropic",
+      "profile_url": "https://x.com/AnthropicAI",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "initials": "A",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 0,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "quotes",
+          "direction": "outgoing",
+          "post_id": "2130380794904317956",
+          "id": "2130513475038494748",
+          "url": "https://x.com/sarthak__bhagat/status/2130513475038494748"
+        }
+      ]
+    },
+    {
       "handle": "AnushkaSharad",
       "name": "AnushkaSharad",
       "profile_url": "https://x.com/AnushkaSharad",
@@ -8502,30 +8526,6 @@
           "post_id": "2122781374323315033",
           "id": "2122807925639151988",
           "url": "https://x.com/jishanarshaikh/status/2122807925639151988"
-        }
-      ]
-    },
-    {
-      "handle": "jkumarsharma998",
-      "name": "Jitendra Kumar Sharma",
-      "profile_url": "https://x.com/jkumarsharma998",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1961791082003668992/_QKdZeuN_normal.jpg",
-      "initials": "JK",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 0,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "1801118423767797790",
-          "id": "1801118423767797790",
-          "url": "https://x.com/sarthak__bhagat/status/1801118423767797790"
         }
       ]
     },
