@@ -82,10 +82,9 @@
             <div class="page-footer">
                 <p>{{ site.name }}<span>Always a work in progress.</span></p>
                 <nav aria-label="Social profiles">
-                    <a href="https://github.com/sarthak268" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                    <a href="https://scholar.google.com/citations?hl=en&amp;user=SLRQlXEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Scholar <span aria-hidden="true">↗</span></a>
-                    <a href="https://www.linkedin.com/in/sarthak-bhagat-1b5206135/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-                    <a href="https://twitter.com/sarthak__bhagat" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a>
+                    {% for profile in site.data.social_profiles %}
+                    <a href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer">{{ profile.name }} <span aria-hidden="true">↗</span></a>
+                    {% endfor %}
                 </nav>
             </div>
         </footer>

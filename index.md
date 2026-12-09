@@ -7,9 +7,14 @@ permalink: /
     <div class="hero-copy">
         <h1 id="home-title">Building scientific <span>superintelligence.</span></h1>
         <p class="hero-intro">I build robotics and AI systems to advance scientific discovery.</p>
-        <div class="hero-actions">
-            <a class="text-link" href="https://twitter.com/sarthak__bhagat" target="_blank" rel="noopener noreferrer">Thoughts on X <span aria-hidden="true">↗</span></a>
-        </div>
+        <nav class="hero-actions" aria-label="Social profiles">
+            {% for profile in site.data.social_profiles %}
+            <a class="text-link" href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer">
+                <img class="hero-social-logo{% if profile.monochrome %} hero-social-logo-mono{% endif %}" src="{{ profile.logo | relative_url }}" width="14" height="14" alt="">
+                {{ profile.name }} <span aria-hidden="true">↗</span>
+            </a>
+            {% endfor %}
+        </nav>
     </div>
     <figure class="home-portrait">
         <img class="portrait-photo" src="/img/me.jpg" alt="Sarthak Bhagat in the mountains" width="600" height="800" fetchpriority="high">

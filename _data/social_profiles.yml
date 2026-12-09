@@ -1,0 +1,14 @@
+- name: GitHub
+  url: https://github.com/sarthak268
+  logo: /img/github.png
+  monochrome: true
+- name: Scholar
+  url: https://scholar.google.com/citations?hl=en&user=SLRQlXEAAAAJ&view_op=list_works&sortby=pubdate
+  logo: /img/google_scholar.png
+- name: LinkedIn
+  url: https://www.linkedin.com/in/sarthak-bhagat-1b5206135/
+  logo: /img/linkedin.png
+- name: X
+  url: https://twitter.com/sarthak__bhagat
+  logo: /img/twitter.svg
+  monochrome: true

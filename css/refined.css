@@ -21,6 +21,12 @@
 .home-page .hero-copy { display: block; }
 .post.home-page #home-title { margin: 0 0 17px; max-width: 530px; font-size: 26px; line-height: 1.45; letter-spacing: -.65px; font-weight: 400; }
 .post.home-page p.hero-intro { margin-bottom: 12px; max-width: 510px; font-size: 15px; color: var(--text-primary); line-height: 1.8; }
+.home-page .hero-actions { margin-top: 36px; gap: 2px 16px; }
+.post.home-page .hero-actions a { gap: 5px; min-height: 32px; color: var(--text-secondary); white-space: nowrap; }
+.post.home-page .hero-actions a:hover { color: var(--text-heading); }
+.post.home-page .hero-actions .hero-social-logo { flex: none; width: 14px; height: 14px; margin: 0; background: none; object-fit: contain; }
+.hero-social-logo-mono { filter: brightness(0); }
+[data-theme='dark'] .hero-social-logo-mono { filter: brightness(0) invert(1); }
 .home-page .home-portrait { grid-column: auto; grid-row: auto; margin-top: 0; }
 .post.home-page .portrait-photo { width: 180px; height: 232px; aspect-ratio: auto; object-fit: cover; border-radius: 6px; }
 .home-page .portrait-photo:hover { transform: none; box-shadow: none; }
