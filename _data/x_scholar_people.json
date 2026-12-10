@@ -1,7 +1,7 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-09T11:45:07.591552+00:00",
-  "updated_date": "2026-12-09",
+  "updated_at": "2026-12-10T03:23:07.815537+00:00",
+  "updated_date": "2026-12-10",
   "posts_considered": 154,
   "people_found": 455,
   "lists_checked": 149,
@@ -13,7 +13,7 @@
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 2,
+    "pages": 5,
     "complete": false,
     "error": true
   },
@@ -4169,7 +4169,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
