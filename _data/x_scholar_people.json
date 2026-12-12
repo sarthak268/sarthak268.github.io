@@ -1,13 +1,13 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-11T15:27:06.307890+00:00",
-  "updated_date": "2026-12-11",
+  "updated_at": "2026-12-12T09:47:47.829386+00:00",
+  "updated_date": "2026-12-12",
   "posts_considered": 156,
-  "people_found": 456,
+  "people_found": 457,
   "lists_checked": 150,
   "lists_available": {
-    "replies": 52,
-    "reposts": 49
+    "reposts": 49,
+    "replies": 52
   },
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
@@ -2693,7 +2693,7 @@
       "handle": "vibespersecond",
       "name": "Sahil Goyal",
       "profile_url": "https://x.com/vibespersecond",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2125234247883431936/-itcQS9b_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2131411546853031936/9j9WrpKM_normal.jpg",
       "initials": "SG",
       "interaction_count": 3,
       "post_count": 3,
@@ -4182,7 +4182,7 @@
       "handle": "Gamanbrew54",
       "name": "Gaman 我慢",
       "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
       "initials": "G我",
       "interaction_count": 2,
       "post_count": 1,
@@ -6479,6 +6479,30 @@
       ]
     },
     {
+      "handle": "coleman",
+      "name": "coleman",
+      "profile_url": "https://x.com/coleman",
+      "avatar_url": "",
+      "initials": "C",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 0,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1500621390558502914",
+          "id": "1500725404750864385",
+          "url": "https://x.com/sarthak__bhagat/status/1500725404750864385"
+        }
+      ]
+    },
+    {
       "handle": "CosmopalRK",
       "name": "Palash Aggrawal",
       "profile_url": "https://x.com/CosmopalRK",
@@ -8688,7 +8712,7 @@
     },
     {
       "handle": "junfanzhu98",
-      "name": "Junfan Zhu 朱俊帆 ✈️ NeurIPS",
+      "name": "Junfan Zhu 朱俊帆 ✈️ CES",
       "profile_url": "https://x.com/junfanzhu98",
       "avatar_url": "https://pbs.twimg.com/profile_images/1875022717742682112/HhUXRPdj_200x200.jpg",
       "initials": "JZ",
