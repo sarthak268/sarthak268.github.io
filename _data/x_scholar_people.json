@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-12T09:47:47.829386+00:00",
-  "updated_date": "2026-12-12",
+  "updated_at": "2026-12-13T04:43:41.096976+00:00",
+  "updated_date": "2026-12-13",
   "posts_considered": 156,
-  "people_found": 457,
+  "people_found": 456,
   "lists_checked": 150,
   "lists_available": {
     "reposts": 49,
@@ -2617,7 +2617,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -4585,7 +4585,7 @@
       "handle": "sanskxr02",
       "name": "Sanskar Pandey",
       "profile_url": "https://x.com/sanskxr02",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1936411826448953344/MjyMokf1_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1936411826448953344/MjyMokf1_normal.jpg",
       "initials": "SP",
       "interaction_count": 2,
       "post_count": 1,
@@ -6475,30 +6475,6 @@
           "post_id": "1598469506367733765",
           "id": "1598469506367733765",
           "url": "https://x.com/sarthak__bhagat/status/1598469506367733765"
-        }
-      ]
-    },
-    {
-      "handle": "coleman",
-      "name": "coleman",
-      "profile_url": "https://x.com/coleman",
-      "avatar_url": "",
-      "initials": "C",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 0,
-      "outgoing": 1,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1500621390558502914",
-          "id": "1500725404750864385",
-          "url": "https://x.com/sarthak__bhagat/status/1500725404750864385"
         }
       ]
     },
@@ -10274,7 +10250,7 @@
       "handle": "patrick_oshag",
       "name": "Patrick OShaughnessy",
       "profile_url": "https://x.com/patrick_oshag",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1964115465065664512/ZFQbGjIU_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2131861875453251584/6V7we-7B_200x200.jpg",
       "initials": "PO",
       "interaction_count": 1,
       "post_count": 1,
