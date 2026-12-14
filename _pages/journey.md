@@ -31,6 +31,17 @@ I also interned at the <a href="https://sutdbrain.wordpress.com/about/">SUTD Bra
     </div>
     <div class="timeline-item">
         <div class="timeline-dot"></div>
+        <div class="timeline-date">2026 - 2026</div>
+        <div class="timeline-content">
+            <div class="timeline-title"><span class="journey-title-text">CEO and Cofounder, Cosmona</span></div>
+            <ul class="timeline-details">
+                <li>Building robots for scientific discovery</li>
+                <li>Merged into Warp Sciences</li>
+            </ul>
+        </div>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-dot"></div>
         <div class="timeline-date">2025 - 2026</div>
         <div class="timeline-content">
 <div class="timeline-title"><a class="journey-logo-link" href="https://www.1x.tech/" aria-label="1X Technologies"><img class="journey-logo journey-logo-image journey-logo-1x-image" src="/img/logos/one-x-robot.png" alt="1X robot"></a><span class="journey-title-text">Research Engineer, <a href="https://www.1x.tech/">1X Technologies</a></span></div>
