@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-13T04:43:41.096976+00:00",
-  "updated_date": "2026-12-13",
+  "updated_at": "2026-12-16T08:44:28.348200+00:00",
+  "updated_date": "2026-12-16",
   "posts_considered": 156,
-  "people_found": 456,
+  "people_found": 458,
   "lists_checked": 150,
   "lists_available": {
     "reposts": 49,
@@ -13,8 +13,9 @@
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 27,
-    "complete": true
+    "pages": 1,
+    "complete": false,
+    "error": true
   },
   "likes_coverage": {
     "configured": false,
@@ -3188,7 +3189,7 @@
     },
     {
       "handle": "debsarkar_sayan",
-      "name": "Sayan Deb Sarkar ✈️ NeurIPS Paris 🇫🇷",
+      "name": "Sayan Deb Sarkar",
       "profile_url": "https://x.com/debsarkar_sayan",
       "avatar_url": "https://pbs.twimg.com/profile_images/2024225813256949760/jrlmcfTR_200x200.jpg",
       "initials": "SD",
@@ -4179,37 +4180,6 @@
       ]
     },
     {
-      "handle": "Gamanbrew54",
-      "name": "Gaman 我慢",
-      "profile_url": "https://x.com/Gamanbrew54",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
-      "initials": "G我",
-      "interaction_count": 2,
-      "post_count": 1,
-      "incoming": 2,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 1,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "2125928682112123038",
-          "id": "2126250539382083602",
-          "url": "https://x.com/Gamanbrew54/status/2126250539382083602"
-        },
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "2125928682112123038",
-          "id": "2125928682112123038",
-          "url": "https://x.com/sarthak__bhagat/status/2125928682112123038"
-        }
-      ]
-    },
-    {
       "handle": "GFaang97609",
       "name": "Memo Ai agent",
       "profile_url": "https://x.com/GFaang97609",
@@ -4585,7 +4555,7 @@
       "handle": "sanskxr02",
       "name": "Sanskar Pandey",
       "profile_url": "https://x.com/sanskxr02",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1936411826448953344/MjyMokf1_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1936411826448953344/MjyMokf1_200x200.jpg",
       "initials": "SP",
       "interaction_count": 2,
       "post_count": 1,
@@ -6479,6 +6449,30 @@
       ]
     },
     {
+      "handle": "coleman",
+      "name": "coleman",
+      "profile_url": "https://x.com/coleman",
+      "avatar_url": "",
+      "initials": "C",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 0,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1500621390558502914",
+          "id": "1500725404750864385",
+          "url": "https://x.com/sarthak__bhagat/status/1500725404750864385"
+        }
+      ]
+    },
+    {
       "handle": "CosmopalRK",
       "name": "Palash Aggrawal",
       "profile_url": "https://x.com/CosmopalRK",
@@ -6576,7 +6570,7 @@
     },
     {
       "handle": "CSProfKGD",
-      "name": "Kosta Derpanis @ #NeurIPS2026 Sydney",
+      "name": "Kosta Derpanis",
       "profile_url": "https://x.com/CSProfKGD",
       "avatar_url": "https://pbs.twimg.com/profile_images/2081105921774956544/j6KROvYJ_200x200.jpg",
       "initials": "KD",
@@ -7610,7 +7604,7 @@
       "handle": "Founder_Mode_",
       "name": "Founder Mode",
       "profile_url": "https://x.com/Founder_Mode_",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2042580445494169600/aWtDDW47_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2132234966964576256/kveQFYM2_200x200.jpg",
       "initials": "FM",
       "interaction_count": 1,
       "post_count": 1,
@@ -8539,6 +8533,30 @@
           "post_id": "2122781374323315033",
           "id": "2122807925639151988",
           "url": "https://x.com/jishanarshaikh/status/2122807925639151988"
+        }
+      ]
+    },
+    {
+      "handle": "jkumarsharma998",
+      "name": "Jitendra Kumar Sharma",
+      "profile_url": "https://x.com/jkumarsharma998",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1961791082003668992/_QKdZeuN_normal.jpg",
+      "initials": "JK",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "1801118423767797790",
+          "id": "1801118423767797790",
+          "url": "https://x.com/sarthak__bhagat/status/1801118423767797790"
         }
       ]
     },
@@ -9715,6 +9733,30 @@
           "post_id": "2044980175654490385",
           "id": "2045004519352967541",
           "url": "https://x.com/mrloldev/status/2045004519352967541"
+        }
+      ]
+    },
+    {
+      "handle": "MTSlive",
+      "name": "MTS",
+      "profile_url": "https://x.com/MTSlive",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2127840251896885248/qS9AVguQ_200x200.jpg",
+      "initials": "M",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 0,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "outgoing",
+          "post_id": "2132247178647339066",
+          "id": "2132247178647339066",
+          "url": "https://x.com/MTSlive/status/2132247178647339066"
         }
       ]
     },
