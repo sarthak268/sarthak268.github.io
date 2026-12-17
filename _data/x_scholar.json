@@ -2,28 +2,30 @@
   "handle": "sarthak__bhagat",
   "name": "Sarthak Bhagat",
   "profile_url": "https://x.com/sarthak__bhagat",
-  "followers": 1672,
-  "updated_at": "2026-12-17T06:10:25.282537+00:00",
+  "followers": 1673,
+  "updated_at": "2026-12-17T13:30:10.116487+00:00",
   "updated_date": "2026-12-17",
   "since_year": 2021,
   "source": "https://api.fxtwitter.com",
-  "timeline_exhausted": true,
+  "timeline_exhausted": false,
   "scope": "Original posts and quote posts by the profile owner. Replies and plain reposts excluded. Previously indexed posts are retained with their last-known engagement.",
   "refresh": {
-    "status": "ok",
+    "status": "partial",
     "new_posts": 0,
-    "refreshed_posts": 156,
-    "retained_posts": 0,
-    "warnings": []
+    "refreshed_posts": 30,
+    "retained_posts": 126,
+    "warnings": [
+      "Timeline stopped at page 4: HTTPError"
+    ]
   },
   "post_count": 156,
   "metrics": {
-    "likes": 2784,
+    "likes": 2783,
     "h_index": 23,
     "i10_index": 56
   },
   "recent_metrics": {
-    "likes": 2696,
+    "likes": 2695,
     "h_index": 22,
     "i10_index": 53
   },
@@ -41,26 +43,26 @@
     {
       "year": 2022,
       "likes": 151,
-      "height": 12.25
+      "height": 12.26
     },
     {
       "year": 2023,
       "likes": 339,
-      "height": 27.49
+      "height": 27.52
     },
     {
       "year": 2024,
       "likes": 502,
-      "height": 40.71
+      "height": 40.75
     },
     {
       "year": 2025,
       "likes": 339,
-      "height": 27.49
+      "height": 27.52
     },
     {
       "year": 2026,
-      "likes": 1233,
+      "likes": 1232,
       "height": 100.0
     }
   ],
@@ -75,11 +77,11 @@
       "title": "We might be entering a decade where centuries-old scientific problems fall in a matter of weeks. Nuclear fusion, aging, interstellar travel, Dyson spheres — things we've long considered science fiction might become engineering problems within our…",
       "date": "2026-11-26",
       "year": 2026,
-      "likes": 268,
+      "likes": 267,
       "reposts": 19,
       "replies": 12,
-      "views": 7645,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 7647,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2122781374323315033",
@@ -94,8 +96,8 @@
       "likes": 200,
       "reposts": 19,
       "replies": 19,
-      "views": 34799,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 34804,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1821757702806368329",
@@ -111,7 +113,7 @@
       "reposts": 48,
       "replies": 5,
       "views": 46656,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2113300177910124670",
@@ -126,8 +128,8 @@
       "likes": 183,
       "reposts": 6,
       "replies": 37,
-      "views": 12617,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 12623,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2074245837593641028",
@@ -271,7 +273,7 @@
       "reposts": 4,
       "replies": 0,
       "views": 5172,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1708427796769309099",
@@ -287,7 +289,7 @@
       "reposts": 5,
       "replies": 1,
       "views": 4303,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1683235499882975232",
@@ -303,7 +305,7 @@
       "reposts": 4,
       "replies": 4,
       "views": 8403,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2114133045918011898",
@@ -319,7 +321,7 @@
       "reposts": 1,
       "replies": 0,
       "views": 1858,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1278723915972407296",
@@ -383,7 +385,7 @@
       "reposts": 5,
       "replies": 0,
       "views": 2033,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1699260126585344194",
@@ -559,7 +561,7 @@
       "reposts": 0,
       "replies": 3,
       "views": 2049,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1985528628541894839",
@@ -623,7 +625,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1907,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2114865177149743312",
@@ -639,7 +641,7 @@
       "reposts": 1,
       "replies": 0,
       "views": 1222,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2102627287959208191",
@@ -655,7 +657,7 @@
       "reposts": 2,
       "replies": 0,
       "views": 4106,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1600276448261963777",
@@ -687,7 +689,7 @@
       "reposts": 1,
       "replies": 1,
       "views": 1679,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1818701067515052422",
@@ -782,8 +784,8 @@
       "likes": 13,
       "reposts": 2,
       "replies": 0,
-      "views": 1268,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 1269,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1640934927561531392",
@@ -815,7 +817,7 @@
       "reposts": 2,
       "replies": 1,
       "views": 5410,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1856406476404994179",
@@ -863,7 +865,7 @@
       "reposts": 0,
       "replies": 3,
       "views": 575,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1973427783356522888",
@@ -943,7 +945,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 713,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "1612355292158631936",
@@ -974,8 +976,8 @@
       "likes": 9,
       "reposts": 0,
       "replies": 0,
-      "views": 905,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 909,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2114508715659579554",
@@ -991,7 +993,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 849,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2094990321323294929",
@@ -1007,7 +1009,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1176,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2079450967100248308",
@@ -1023,7 +1025,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 1203,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2044473945571922023",
@@ -1119,7 +1121,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 478,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2077888999713317153",
@@ -1135,7 +1137,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 1094,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2070689901113454683",
@@ -1247,7 +1249,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 642,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2096707842921386412",
@@ -1263,7 +1265,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 398,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2040207896961786100",
@@ -1470,8 +1472,8 @@
       "likes": 5,
       "reposts": 0,
       "replies": 0,
-      "views": 526,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "views": 527,
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2056886462755504337",
@@ -1663,7 +1665,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 403,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2097401836684894606",
@@ -1679,7 +1681,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 539,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2039580702933733484",
@@ -2143,7 +2145,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 290,
-      "refreshed_at": "2026-12-17T06:10:25.282537+00:00"
+      "refreshed_at": "2026-12-17T13:30:10.116487+00:00"
     },
     {
       "id": "2032965897103552805",
