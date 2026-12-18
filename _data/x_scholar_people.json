@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-17T13:31:40.498186+00:00",
-  "updated_date": "2026-12-17",
+  "updated_at": "2026-12-18T13:05:14.279001+00:00",
+  "updated_date": "2026-12-18",
   "posts_considered": 156,
-  "people_found": 458,
+  "people_found": 460,
   "lists_checked": 150,
   "lists_available": {
     "reposts": 49,
@@ -12,10 +12,9 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
-    "complete": false,
-    "error": true
+    "available": true,
+    "pages": 27,
+    "complete": true
   },
   "likes_coverage": {
     "configured": false,
@@ -4176,6 +4175,37 @@
           "post_id": "2055324348332871779",
           "id": "2056886462755504337",
           "url": "https://x.com/sarthak__bhagat/status/2056886462755504337"
+        }
+      ]
+    },
+    {
+      "handle": "Gamanbrew54",
+      "name": "Gaman 我慢",
+      "profile_url": "https://x.com/Gamanbrew54",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1436286480545042434/mzftT875_200x200.jpg",
+      "initials": "G我",
+      "interaction_count": 2,
+      "post_count": 1,
+      "incoming": 2,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2125928682112123038",
+          "id": "2126250539382083602",
+          "url": "https://x.com/Gamanbrew54/status/2126250539382083602"
+        },
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "2125928682112123038",
+          "id": "2125928682112123038",
+          "url": "https://x.com/sarthak__bhagat/status/2125928682112123038"
         }
       ]
     },
@@ -11557,6 +11587,30 @@
           "post_id": "2125928682112123038",
           "id": "2125928682112123038",
           "url": "https://x.com/sarthak__bhagat/status/2125928682112123038"
+        }
+      ]
+    },
+    {
+      "handle": "stevencheng",
+      "name": "Steven Cheng",
+      "profile_url": "https://x.com/stevencheng",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2111627348323999744/bkFpiCUy_200x200.jpg",
+      "initials": "SC",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2113300177910124670",
+          "id": "2113391487111274877",
+          "url": "https://x.com/stevencheng/status/2113391487111274877"
         }
       ]
     },
