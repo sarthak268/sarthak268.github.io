@@ -1,21 +1,20 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-18T22:14:40.033780+00:00",
-  "updated_date": "2026-12-18",
+  "updated_at": "2026-12-19T12:35:09.531388+00:00",
+  "updated_date": "2026-12-19",
   "posts_considered": 156,
   "people_found": 460,
-  "lists_checked": 150,
+  "lists_checked": 151,
   "lists_available": {
     "reposts": 49,
-    "replies": 52
+    "replies": 53
   },
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
-    "complete": false,
-    "error": true
+    "available": true,
+    "pages": 27,
+    "complete": true
   },
   "likes_coverage": {
     "configured": false,
@@ -3312,6 +3311,37 @@
       ]
     },
     {
+      "handle": "heyvineetjoshi",
+      "name": "Vineet Joshi",
+      "profile_url": "https://x.com/heyvineetjoshi",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1498156718798573568/VfNvVjkZ_200x200.jpg",
+      "initials": "VJ",
+      "interaction_count": 2,
+      "post_count": 2,
+      "incoming": 1,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 2,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1354012392007471105",
+          "id": "1354019975606931457",
+          "url": "https://x.com/heyvineetjoshi/status/1354019975606931457"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1354019975606931457",
+          "id": "1354021932346208257",
+          "url": "https://x.com/sarthak__bhagat/status/1354021932346208257"
+        }
+      ]
+    },
+    {
       "handle": "ImJustALaptop",
       "name": "That escalated quickly",
       "profile_url": "https://x.com/ImJustALaptop",
@@ -3618,6 +3648,37 @@
           "post_id": "1251933821588647936",
           "id": "1251935809768325120",
           "url": "https://x.com/sarthak__bhagat/status/1251935809768325120"
+        }
+      ]
+    },
+    {
+      "handle": "ReddySuryatej",
+      "name": "Suryatej Reddy",
+      "profile_url": "https://x.com/ReddySuryatej",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1944257200723243008/xLmndIM5_200x200.jpg",
+      "initials": "SR",
+      "interaction_count": 2,
+      "post_count": 2,
+      "incoming": 1,
+      "outgoing": 1,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 2,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1251911247689248774",
+          "id": "1251919858243174406",
+          "url": "https://x.com/ReddySuryatej/status/1251919858243174406"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1251919858243174406",
+          "id": "1251931909602471936",
+          "url": "https://x.com/sarthak__bhagat/status/1251931909602471936"
         }
       ]
     },
@@ -7978,30 +8039,6 @@
       ]
     },
     {
-      "handle": "heyvineetjoshi",
-      "name": "heyvineetjoshi",
-      "profile_url": "https://x.com/heyvineetjoshi",
-      "avatar_url": "",
-      "initials": "H",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 0,
-      "outgoing": 1,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1354019975606931457",
-          "id": "1354021932346208257",
-          "url": "https://x.com/sarthak__bhagat/status/1354021932346208257"
-        }
-      ]
-    },
-    {
       "handle": "humanoidsdaily",
       "name": "Humanoids daily",
       "profile_url": "https://x.com/humanoidsdaily",
@@ -10782,30 +10819,6 @@
           "post_id": "2122781374323315033",
           "id": "2124089474787549363",
           "url": "https://x.com/rebab04/status/2124089474787549363"
-        }
-      ]
-    },
-    {
-      "handle": "ReddySuryatej",
-      "name": "ReddySuryatej",
-      "profile_url": "https://x.com/ReddySuryatej",
-      "avatar_url": "",
-      "initials": "R",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 0,
-      "outgoing": 1,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1251919858243174406",
-          "id": "1251931909602471936",
-          "url": "https://x.com/sarthak__bhagat/status/1251931909602471936"
         }
       ]
     },
