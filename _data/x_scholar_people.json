@@ -1,7 +1,7 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-19T12:35:09.531388+00:00",
-  "updated_date": "2026-12-19",
+  "updated_at": "2026-12-20T21:48:44.365449+00:00",
+  "updated_date": "2026-12-20",
   "posts_considered": 156,
   "people_found": 460,
   "lists_checked": 151,
@@ -4967,6 +4967,30 @@
       ]
     },
     {
+      "handle": "_Alamaja_",
+      "name": "Alamaja",
+      "profile_url": "https://x.com/_Alamaja_",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2119808144423448576/j9ZmoqqM_normal.jpg",
+      "initials": "A",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "2122781374323315033",
+          "id": "2122781374323315033",
+          "url": "https://x.com/sarthak__bhagat/status/2122781374323315033"
+        }
+      ]
+    },
+    {
       "handle": "_animeshsinha_",
       "name": "_animeshsinha_",
       "profile_url": "https://x.com/_animeshsinha_",
@@ -5995,30 +6019,6 @@
           "post_id": "2114214937648300310",
           "id": "2114508715659579554",
           "url": "https://x.com/sarthak__bhagat/status/2114508715659579554"
-        }
-      ]
-    },
-    {
-      "handle": "Bailey_Advent",
-      "name": "Andrew S.",
-      "profile_url": "https://x.com/Bailey_Advent",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1818759506307751936/S77FA8Kq_normal.jpg",
-      "initials": "AS",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 0,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "1987244069274460499",
-          "id": "1987244069274460499",
-          "url": "https://x.com/sarthak__bhagat/status/1987244069274460499"
         }
       ]
     },
@@ -8640,7 +8640,7 @@
     },
     {
       "handle": "josancamon19",
-      "name": "Joan Cabezas @ NeurIPS Atlanta",
+      "name": "Joan Cabezas",
       "profile_url": "https://x.com/josancamon19",
       "avatar_url": "https://pbs.twimg.com/profile_images/1976497202802593792/Y87vwKUU_200x200.jpg",
       "initials": "JC",
@@ -12528,7 +12528,7 @@
     },
     {
       "handle": "Vishruth_N",
-      "name": "Vishruth N 🛫 NeurIPS ‘26",
+      "name": "Vishruth N",
       "profile_url": "https://x.com/Vishruth_N",
       "avatar_url": "https://pbs.twimg.com/profile_images/1774565280964030464/P7x8H9CI_200x200.jpg",
       "initials": "VN",
