@@ -1,21 +1,20 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-23T14:05:41.021415+00:00",
+  "updated_at": "2026-12-23T23:17:30.851887+00:00",
   "updated_date": "2026-12-23",
   "posts_considered": 157,
   "people_found": 457,
   "lists_checked": 151,
   "lists_available": {
     "reposts": 49,
-    "replies": 53
+    "replies": 52
   },
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 2,
-    "complete": false,
-    "error": true
+    "pages": 27,
+    "complete": true
   },
   "likes_coverage": {
     "configured": false,
@@ -959,79 +958,6 @@
       ]
     },
     {
-      "handle": "praveenvnktsh",
-      "name": "Praveen Venkatesh",
-      "profile_url": "https://x.com/praveenvnktsh",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2023191651620147200/ZiDhgd-y_200x200.jpg",
-      "initials": "PV",
-      "interaction_count": 8,
-      "post_count": 8,
-      "incoming": 4,
-      "outgoing": 4,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 8,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "1622815447807856642",
-          "id": "1622823631070941184",
-          "url": "https://x.com/praveenvnktsh/status/1622823631070941184"
-        },
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "1767653644743430305",
-          "id": "1767677071721951412",
-          "url": "https://x.com/praveenvnktsh/status/1767677071721951412"
-        },
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "1770587728528150685",
-          "id": "1770625324977475744",
-          "url": "https://x.com/praveenvnktsh/status/1770625324977475744"
-        },
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "2109447113612591116",
-          "id": "2109448069091828116",
-          "url": "https://x.com/praveenvnktsh/status/2109448069091828116"
-        },
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1622823631070941184",
-          "id": "1622826029797572608",
-          "url": "https://x.com/sarthak__bhagat/status/1622826029797572608"
-        },
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1652077478297387008",
-          "id": "1652078090544386048",
-          "url": "https://x.com/sarthak__bhagat/status/1652078090544386048"
-        },
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "1770625324977475744",
-          "id": "1770626874227433736",
-          "url": "https://x.com/sarthak__bhagat/status/1770626874227433736"
-        },
-        {
-          "kind": "replies",
-          "direction": "outgoing",
-          "post_id": "2048169081178820654",
-          "id": "2048169749289570735",
-          "url": "https://x.com/sarthak__bhagat/status/2048169749289570735"
-        }
-      ]
-    },
-    {
       "handle": "saihv",
       "name": "Sai Vemprala",
       "profile_url": "https://x.com/saihv",
@@ -1167,6 +1093,72 @@
           "post_id": "1970561900342644907",
           "id": "1970561900342644907",
           "url": "https://x.com/pranaygupta36/status/1970561900342644907"
+        }
+      ]
+    },
+    {
+      "handle": "praveenvnktsh",
+      "name": "Praveen Venkatesh",
+      "profile_url": "https://x.com/praveenvnktsh",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2023191651620147200/ZiDhgd-y_200x200.jpg",
+      "initials": "PV",
+      "interaction_count": 7,
+      "post_count": 7,
+      "incoming": 3,
+      "outgoing": 4,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 7,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1622815447807856642",
+          "id": "1622823631070941184",
+          "url": "https://x.com/praveenvnktsh/status/1622823631070941184"
+        },
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "1767653644743430305",
+          "id": "1767677071721951412",
+          "url": "https://x.com/praveenvnktsh/status/1767677071721951412"
+        },
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2109447113612591116",
+          "id": "2109448069091828116",
+          "url": "https://x.com/praveenvnktsh/status/2109448069091828116"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1622823631070941184",
+          "id": "1622826029797572608",
+          "url": "https://x.com/sarthak__bhagat/status/1622826029797572608"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1652077478297387008",
+          "id": "1652078090544386048",
+          "url": "https://x.com/sarthak__bhagat/status/1652078090544386048"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "1770625324977475744",
+          "id": "1770626874227433736",
+          "url": "https://x.com/sarthak__bhagat/status/1770626874227433736"
+        },
+        {
+          "kind": "replies",
+          "direction": "outgoing",
+          "post_id": "2048169081178820654",
+          "id": "2048169749289570735",
+          "url": "https://x.com/sarthak__bhagat/status/2048169749289570735"
         }
       ]
     },
@@ -2618,7 +2610,7 @@
       "handle": "rutavms",
       "name": "Rutav",
       "profile_url": "https://x.com/rutavms",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_200x200.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1743512660375633920/oShWVHoL_normal.jpg",
       "initials": "R",
       "interaction_count": 3,
       "post_count": 2,
@@ -5144,10 +5136,10 @@
     },
     {
       "handle": "abidlabs",
-      "name": "🍉 Abubakar Abid",
+      "name": "Abubakar Abid",
       "profile_url": "https://x.com/abidlabs",
       "avatar_url": "https://pbs.twimg.com/profile_images/1927783340440178688/j9qLpAvM_200x200.jpg",
-      "initials": "🍉A",
+      "initials": "AA",
       "interaction_count": 1,
       "post_count": 1,
       "incoming": 0,
@@ -8000,10 +7992,10 @@
     },
     {
       "handle": "Hesamation",
-      "name": "ℏεsam",
+      "name": "hesam",
       "profile_url": "https://x.com/Hesamation",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1978647680357134336/ioMmfkXF_200x200.jpg",
-      "initials": "ℏ",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2135756113660264448/gOjlZcyy_200x200.jpg",
+      "initials": "H",
       "interaction_count": 1,
       "post_count": 1,
       "incoming": 0,
