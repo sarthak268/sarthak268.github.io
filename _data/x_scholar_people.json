@@ -1,6 +1,6 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-24T06:27:06.761056+00:00",
+  "updated_at": "2026-12-24T19:00:34.633518+00:00",
   "updated_date": "2026-12-24",
   "posts_considered": 157,
   "people_found": 457,
@@ -13,9 +13,8 @@
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
     "available": true,
-    "pages": 17,
-    "complete": false,
-    "error": true
+    "pages": 27,
+    "complete": true
   },
   "likes_coverage": {
     "configured": false,
