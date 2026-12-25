@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-24T19:00:34.633518+00:00",
-  "updated_date": "2026-12-24",
+  "updated_at": "2026-12-25T06:32:38.449518+00:00",
+  "updated_date": "2026-12-25",
   "posts_considered": 157,
-  "people_found": 457,
+  "people_found": 458,
   "lists_checked": 151,
   "lists_available": {
     "reposts": 49,
@@ -12,9 +12,10 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": true,
-    "pages": 27,
-    "complete": true
+    "available": false,
+    "pages": 0,
+    "complete": false,
+    "error": true
   },
   "likes_coverage": {
     "configured": false,
@@ -8882,6 +8883,30 @@
           "post_id": "1599513373900935168",
           "id": "1599513373900935168",
           "url": "https://x.com/sarthak__bhagat/status/1599513373900935168"
+        }
+      ]
+    },
+    {
+      "handle": "KrisMayhew133",
+      "name": "Aparayan SI",
+      "profile_url": "https://x.com/KrisMayhew133",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2108636911632101377/rwtru3Dw_200x200.jpg",
+      "initials": "AS",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "evidence": [
+        {
+          "kind": "replies",
+          "direction": "incoming",
+          "post_id": "2125928682112123038",
+          "id": "2126158588381114738",
+          "url": "https://x.com/KrisMayhew133/status/2126158588381114738"
         }
       ]
     },
