@@ -1038,5 +1038,26 @@
     "name": "Zurich",
     "region": "Switzerland",
     "type": "visited"
+  },
+  {
+    "lat": 18.4655,
+    "lng": -66.1057,
+    "name": "San Juan",
+    "region": "Puerto Rico",
+    "type": "visited"
+  },
+  {
+    "lat": 18.1491,
+    "lng": -65.4427,
+    "name": "Vieques",
+    "region": "Puerto Rico",
+    "type": "visited"
+  },
+  {
+    "lat": 18.301,
+    "lng": -65.301,
+    "name": "Culebra",
+    "region": "Puerto Rico",
+    "type": "visited"
   }
 ]
