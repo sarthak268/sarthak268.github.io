@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-25T06:32:38.449518+00:00",
-  "updated_date": "2026-12-25",
+  "updated_at": "2026-12-26T06:18:22.062444+00:00",
+  "updated_date": "2026-12-26",
   "posts_considered": 157,
-  "people_found": 458,
+  "people_found": 459,
   "lists_checked": 151,
   "lists_available": {
     "reposts": 49,
@@ -6751,6 +6751,30 @@
       ]
     },
     {
+      "handle": "DarkMatteMusic",
+      "name": "最暗物質",
+      "profile_url": "https://x.com/DarkMatteMusic",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136336287468806144/K-B-3LTF_normal.png",
+      "initials": "最",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "2114865177149743312",
+          "id": "2114865177149743312",
+          "url": "https://x.com/sarthak__bhagat/status/2114865177149743312"
+        }
+      ]
+    },
+    {
       "handle": "Darmina_Jivani",
       "name": "Dr. Darmina Jivani",
       "profile_url": "https://x.com/Darmina_Jivani",
@@ -6939,30 +6963,6 @@
           "post_id": "1242125692851990528",
           "id": "1242125692851990528",
           "url": "https://x.com/dlowd/status/1242125692851990528"
-        }
-      ]
-    },
-    {
-      "handle": "dmthefounder",
-      "name": "DMtheFounder",
-      "profile_url": "https://x.com/dmthefounder",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2110801166657560576/KbsO1baG_200x200.png",
-      "initials": "D",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 1,
-      "reposts": 0,
-      "evidence": [
-        {
-          "kind": "replies",
-          "direction": "incoming",
-          "post_id": "2122781374323315033",
-          "id": "2123766699472400693",
-          "url": "https://x.com/dmthefounder/status/2123766699472400693"
         }
       ]
     },
@@ -8187,6 +8187,30 @@
           "post_id": "2125928682112123038",
           "id": "2125928682112123038",
           "url": "https://x.com/sarthak__bhagat/status/2125928682112123038"
+        }
+      ]
+    },
+    {
+      "handle": "InnovEngElia",
+      "name": "Elias Wagner",
+      "profile_url": "https://x.com/InnovEngElia",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1865033738926596096/jA2f3zvP_normal.jpg",
+      "initials": "EW",
+      "interaction_count": 1,
+      "post_count": 1,
+      "incoming": 1,
+      "outgoing": 0,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 1,
+      "evidence": [
+        {
+          "kind": "reposts",
+          "direction": "incoming",
+          "post_id": "2043758568537727351",
+          "id": "2043758568537727351",
+          "url": "https://x.com/sarthak__bhagat/status/2043758568537727351"
         }
       ]
     },
@@ -10090,7 +10114,7 @@
       "handle": "nrmehta",
       "name": "Nick Mehta",
       "profile_url": "https://x.com/nrmehta",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2064890445612892160/Mc0yUPue_normal.jpg",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2136661778214137856/Lgz6pMOZ_normal.jpg",
       "initials": "NM",
       "interaction_count": 1,
       "post_count": 1,
