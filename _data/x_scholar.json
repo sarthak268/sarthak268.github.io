@@ -3,18 +3,23 @@
   "name": "Sarthak Bhagat",
   "profile_url": "https://x.com/sarthak__bhagat",
   "followers": 1676,
-  "updated_at": "2026-12-26T06:17:16.252125+00:00",
-  "updated_date": "2026-12-26",
+  "updated_at": "2026-12-27T13:40:19.159324+00:00",
+  "updated_date": "2026-12-27",
   "since_year": 2021,
   "source": "https://api.fxtwitter.com",
-  "timeline_exhausted": true,
+  "timeline_exhausted": false,
   "scope": "Original posts and quote posts by the profile owner. Replies and plain reposts excluded. Previously indexed posts are retained with their last-known engagement.",
   "refresh": {
-    "status": "ok",
+    "status": "partial",
     "new_posts": 0,
-    "refreshed_posts": 157,
-    "retained_posts": 0,
-    "warnings": []
+    "refreshed_posts": 18,
+    "retained_posts": 139,
+    "warnings": [
+      "Profile metadata unavailable: HTTPError",
+      "Timeline stopped at page 3: HTTPError",
+      "Post 1708427796769309099 could not be refreshed: HTTPError",
+      "Post 1846760875438604543 could not be refreshed: HTTPError"
+    ]
   },
   "post_count": 157,
   "metrics": {
@@ -76,10 +81,10 @@
       "date": "2026-11-26",
       "year": 2026,
       "likes": 268,
-      "reposts": 19,
+      "reposts": 18,
       "replies": 12,
       "views": 7664,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2122781374323315033",
@@ -94,8 +99,8 @@
       "likes": 200,
       "reposts": 19,
       "replies": 18,
-      "views": 34934,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 34943,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1821757702806368329",
@@ -111,7 +116,7 @@
       "reposts": 48,
       "replies": 5,
       "views": 46661,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2113300177910124670",
@@ -126,8 +131,8 @@
       "likes": 184,
       "reposts": 6,
       "replies": 37,
-      "views": 12718,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 12723,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2074245837593641028",
@@ -303,7 +308,7 @@
       "reposts": 4,
       "replies": 4,
       "views": 8403,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2114133045918011898",
@@ -318,8 +323,8 @@
       "likes": 27,
       "reposts": 1,
       "replies": 0,
-      "views": 1859,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 1860,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1278723915972407296",
@@ -622,8 +627,8 @@
       "likes": 17,
       "reposts": 0,
       "replies": 1,
-      "views": 1909,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 1910,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2114865177149743312",
@@ -638,8 +643,8 @@
       "likes": 16,
       "reposts": 1,
       "replies": 0,
-      "views": 1223,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 1224,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2102627287959208191",
@@ -671,7 +676,7 @@
       "reposts": 1,
       "replies": 1,
       "views": 1679,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1818701067515052422",
@@ -783,7 +788,7 @@
       "reposts": 2,
       "replies": 0,
       "views": 1278,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1640934927561531392",
@@ -815,7 +820,7 @@
       "reposts": 2,
       "replies": 1,
       "views": 5410,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1856406476404994179",
@@ -863,7 +868,7 @@
       "reposts": 0,
       "replies": 3,
       "views": 575,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1973427783356522888",
@@ -942,8 +947,8 @@
       "likes": 10,
       "reposts": 0,
       "replies": 0,
-      "views": 546,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 551,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2122073311811395769",
@@ -958,8 +963,8 @@
       "likes": 10,
       "reposts": 0,
       "replies": 0,
-      "views": 716,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 717,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "1612355292158631936",
@@ -991,7 +996,7 @@
       "reposts": 0,
       "replies": 1,
       "views": 951,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2114508715659579554",
@@ -1006,8 +1011,8 @@
       "likes": 9,
       "reposts": 0,
       "replies": 1,
-      "views": 850,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 851,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2094990321323294929",
@@ -1262,8 +1267,8 @@
       "likes": 7,
       "reposts": 0,
       "replies": 1,
-      "views": 644,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "views": 645,
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2096707842921386412",
@@ -1487,7 +1492,7 @@
       "reposts": 0,
       "replies": 0,
       "views": 534,
-      "refreshed_at": "2026-12-26T06:17:16.252125+00:00"
+      "refreshed_at": "2026-12-27T13:40:19.159324+00:00"
     },
     {
       "id": "2056886462755504337",

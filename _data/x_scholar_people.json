@@ -1,9 +1,9 @@
 {
   "handle": "sarthak__bhagat",
-  "updated_at": "2026-12-26T06:18:22.062444+00:00",
-  "updated_date": "2026-12-26",
+  "updated_at": "2026-12-27T13:41:48.451066+00:00",
+  "updated_date": "2026-12-27",
   "posts_considered": 157,
-  "people_found": 459,
+  "people_found": 458,
   "lists_checked": 151,
   "lists_available": {
     "reposts": 49,
@@ -12,8 +12,8 @@
   "scope": "Observed replies, reposts, and quotes in both directions, plus authenticated likes when available. A sample, not a complete history.",
   "ranking": "Deduplicated interactions in both directions; ties favor mutual interactions, then handle.",
   "outgoing_reply_coverage": {
-    "available": false,
-    "pages": 0,
+    "available": true,
+    "pages": 1,
     "complete": false,
     "error": true
   },
@@ -6747,30 +6747,6 @@
           "post_id": "1745280644392145035",
           "id": "1745280644392145035",
           "url": "https://x.com/daraladje/status/1745280644392145035"
-        }
-      ]
-    },
-    {
-      "handle": "DarkMatteMusic",
-      "name": "最暗物質",
-      "profile_url": "https://x.com/DarkMatteMusic",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2136336287468806144/K-B-3LTF_normal.png",
-      "initials": "最",
-      "interaction_count": 1,
-      "post_count": 1,
-      "incoming": 1,
-      "outgoing": 0,
-      "likes": 0,
-      "quotes": 0,
-      "replies": 0,
-      "reposts": 1,
-      "evidence": [
-        {
-          "kind": "reposts",
-          "direction": "incoming",
-          "post_id": "2114865177149743312",
-          "id": "2114865177149743312",
-          "url": "https://x.com/sarthak__bhagat/status/2114865177149743312"
         }
       ]
     },
